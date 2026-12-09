@@ -29,12 +29,12 @@ def estimate(profile, demo=False):
                 recommendations=suggestions(profile),version=bundle["metadata"]["version"],
                 timestamp=datetime.now(timezone.utc).isoformat(),demo=demo)
 
-def persist(db, result, student=None, *, seed=False):
-    if public_demo and not seed:
+def persist(db, result, student=None, *, seed_student_id=None):
+    if public_demo and seed_student_id is None:
         return result
     timestamp = result["timestamp"]
     if student is None:
-        student = Student(id=str(uuid4()),created_at=timestamp,display_number=StudentNumber())
+        student = Student(id=seed_student_id or str(uuid4()),created_at=timestamp,display_number=StudentNumber())
         db.add(student)
         db.flush()
     result["student_number"] = student.display_number.number

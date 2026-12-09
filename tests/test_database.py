@@ -31,3 +31,28 @@ def test_existing_students_receive_stable_searchable_numbers(profile):
         assert len(matches) == 2 and {row["student_number"] for row in matches} == {number}
     with TestClient(app) as restarted:
         assert restarted.get("/students/"+internal_id).json()["student_number"] == number
+
+def test_hosted_sample_ids_match_across_instances(monkeypatch):
+    from sqlalchemy import create_engine, select
+    from sqlalchemy.orm import sessionmaker
+    from backend.database import Base
+    from backend.models import Prediction
+    from backend.services import demo_service
+
+    sample_ids = []
+    for _ in range(2):
+        instance = create_engine("sqlite://")
+        try:
+            Base.metadata.create_all(instance)
+            sessions = sessionmaker(instance)
+            monkeypatch.setattr(demo_service, "Session", sessions)
+            demo_service.seed_hosted_dashboard()
+            with sessions() as db:
+                sample_ids.append(sorted(
+                    (row.id,row.result["student_id"],row.result["student_number"])
+                    for row in db.scalars(select(Prediction))
+                ))
+        finally:
+            instance.dispose()
+    assert len(sample_ids[0]) == 60
+    assert sample_ids[0] == sample_ids[1]
