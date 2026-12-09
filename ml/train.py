@@ -40,7 +40,7 @@ def main():
     for directory in (MODELS, FIGURES, ROOT/"data/processed", ROOT/"data/samples"):
         directory.mkdir(parents=True, exist_ok=True)
     data.to_csv(ROOT/"data/processed/cleaned_data.csv", index=False)
-    data[list(FIELDS)].head(15).to_csv(ROOT/"data/samples/sample_students.csv", index=False)
+    data[list(FIELDS)].head(60).to_csv(ROOT/"data/samples/sample_students.csv", index=False)
     X_train, X_cal, X_test, y_train, y_cal, y_test = split_data(data)
     cv = KFold(5, shuffle=True, random_state=SEED)
     regressors = {

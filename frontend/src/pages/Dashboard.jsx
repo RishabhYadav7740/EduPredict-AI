@@ -1,4 +1,4 @@
-import {Activity,ArrowRight,BookOpen,CalendarCheck,ChartNoAxesCombined,Clock,GraduationCap,Target,Users} from 'lucide-react'
+import {Activity,ArrowRight,BookOpen,CalendarCheck,ChartNoAxesCombined,Clock,Target,Users} from 'lucide-react'
 import {Link} from 'react-router-dom'
 import {Bars,Points,distribution} from '../components/Charts'
 import {Filters,Records,useFilters} from '../components/Records'
@@ -21,12 +21,11 @@ export default function Dashboard(){
     ['Students analysed',stats.students,Users],['Total predictions',stats.predictions,Activity],
     ['Avg. predicted score',format(stats.average_score),Target],['Avg. attendance',stats.average_attendance==null?'—':format(stats.average_attendance)+'%',CalendarCheck],
     ['Avg. study / week',stats.average_study==null?'—':format(stats.average_study)+' h',Clock],['Avg. previous score',format(stats.average_previous),BookOpen],
-    ['Below passing threshold',stats.below,GraduationCap],['Avg. change vs previous',format(stats.average_change),ChartNoAxesCombined],
   ]
   const points=items.map(r=>({...r.profile,score:r.score}))
   return <><div className="heading section-head"><div><h1>Academic analytics</h1><p>Explore predicted exam scores and saved academic profiles.</p></div><Link className="button" to="/predict">New prediction <ArrowRight size={17}/></Link></div>
     <Filters {...filters} refresh={request.refresh} items={items}/><Feedback {...request}/>
-    <div className="stat-grid">{cards.map(([label,value,Icon])=><section className="card stat" key={label}><span><Icon size={16}/>{label}</span><strong>{value??'—'}</strong></section>)}</div>
+    <div className="stat-grid dashboard-stats">{cards.map(([label,value,Icon])=><section className="card stat" key={label}><span><Icon size={16}/>{label}</span><strong>{value??'—'}</strong></section>)}</div>
     {request.data&&<p className="muted update">Passing threshold {stats.pass_mark} / 100</p>}
     {items.length===0?<section className="card empty"><ChartNoAxesCombined size={24}/><h3>No matching predictions</h3><p>Run a prediction in the local workspace to build your dashboard.</p><Link className="outline" to="/predict">Predict a score</Link></section>:
       <><div className="chart-grid"><Bars title="Predicted score distribution" data={distribution(points.map(p=>p.score))}/>

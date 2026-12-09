@@ -19,7 +19,5 @@ export default function Home(){
       <div><span><b>{format(metrics?.mae,2)}</b><small>Test MAE · points</small></span><span><b>{info?.records?.toLocaleString()||'—'}</b><small>Dataset records</small></span></div>
       <Link to="/model">View evaluation <ArrowRight size={15}/></Link></div></section>
     <div className="home-grid">{features.map(([Icon,title,copy,path])=><Link className="card feature" key={path} to={path}><span><Icon size={22}/></span><h3>{title}</h3><p>{copy}</p><ArrowRight size={19}/></Link>)}</div>
-    <section className="card home-flow"><h2>From profile to score</h2><p>Enter an academic profile. The trained regression pipeline prepares the inputs, estimates a score and calculates Shapley contributions. The local workspace stores anonymous predictions for review.</p>
-      <p className="muted">React · FastAPI · scikit-learn · SQLite / PostgreSQL</p></section></>
+  </>
 }
-

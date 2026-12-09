@@ -41,7 +41,6 @@ export default function App(){
       <button className="outline theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} onClick={()=>setDark(!dark)}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button></div></header>
     <main><Routes>{links.map(([,path,,Page])=><Route key={path} path={path} element={<Page publicDemo={health.data?.public_demo}/>}/>)}
       <Route path="*" element={<div className="card"><h1>Page unavailable</h1><Link to="/">Go to overview <ArrowUpRight size={15}/></Link></div>}/></Routes></main>
-    <footer className="disclaimer">Educational demonstration. Use actual assessments and teacher judgment for academic decisions. {health.data?.public_demo&&'Hosted predictions are temporary. Use sample data only.'}</footer>
     </div></div>
 }
 

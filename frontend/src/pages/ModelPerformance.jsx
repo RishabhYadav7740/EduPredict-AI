@@ -21,7 +21,6 @@ export default function ModelPerformance(){
     <Bars title="Test R² by model" horizontal data={m.comparison.map(row=>({label:row.model,value:Number(format(row.r2,3))}))}/>
     <Bars title="Permutation importance" horizontal data={m.importance.map(row=>({label:row.feature.replaceAll('_',' '),value:row.value}))}/>
     <Bars title="Test MAE by attendance band" caption={m.attendance_error.map(row=>row.band+' · n='+row.count).join(' / ')} data={m.attendance_error.map(row=>({label:row.band,value:row.mae}))}/></div>
-    <section className="card"><h3>Prediction interval evaluation</h3><p>{m.interval.calibration_rows} calibration rows · {m.interval.test_rows} test rows · Unclipped half-width {format(m.interval.radius,2)} points.</p></section></>}
-    {i&&<section className="card"><h3>Known limitations</h3><ul className="compact-list">{i.limitations.map(item=><li key={item}>{item}</li>)}</ul></section>}</>
+    </>}
+  </>
 }
-
