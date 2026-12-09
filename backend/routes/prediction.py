@@ -7,6 +7,7 @@ from backend.database import session
 from backend.models import Prediction, Student
 from backend.schemas import PredictRequest, PredictionResponse, Profile
 from backend.services.prediction_service import estimate, persist
+from backend.services.student_numbers import prediction_result
 
 router = APIRouter(tags=["Predictions"])
 
@@ -52,5 +53,4 @@ def detail(prediction_id: UUID, db=Depends(session)):
     prediction = db.get(Prediction,str(prediction_id))
     if not prediction:
         raise HTTPException(404,"Prediction not found.")
-    return prediction.result
-
+    return prediction_result(prediction)

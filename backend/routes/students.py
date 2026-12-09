@@ -7,21 +7,22 @@ from backend.database import session
 from backend.models import AcademicRecord, Prediction, Recommendation, Student
 from backend.schemas import Filters
 from backend.services.analytics_service import rows
+from backend.services.student_numbers import prediction_result
 
 router = APIRouter(tags=["History"])
 
 @router.get("/students")
 def students(offset: int=Query(0,ge=0), limit: int=Query(25,ge=1,le=100), db=Depends(session)):
     stmt = select(Student).order_by(Student.created_at.desc(), Student.id).offset(offset).limit(limit)
-    return [{"id":r.id,"created_at":r.created_at} for r in db.scalars(stmt)]
+    return [{"id":r.id,"student_number":r.display_number.number,"created_at":r.created_at} for r in db.scalars(stmt)]
 
 @router.get("/students/{student_id}")
 def student(student_id: UUID, db=Depends(session)):
     record = db.get(Student,str(student_id))
     if not record:
         raise HTTPException(404,"Student not found.")
-    return dict(id=record.id,created_at=record.created_at,
-                predictions=[p.result for x in record.records for p in x.predictions])
+    return dict(id=record.id,student_number=record.display_number.number,created_at=record.created_at,
+                predictions=[prediction_result(p) for x in record.records for p in x.predictions])
 
 @router.get("/predictions")
 def predictions(filters: Filters=Depends(), page: int=Query(1,ge=1), size: int=Query(15,ge=1,le=100),

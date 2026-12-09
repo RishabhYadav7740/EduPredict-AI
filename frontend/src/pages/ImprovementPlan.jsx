@@ -16,7 +16,7 @@ export default function ImprovementPlan(){
     <Feedback {...fields}/><Feedback {...history}/>
     <div className="split"><form className="card" onSubmit={e=>{e.preventDefault();request.run(()=>post('/recommendations',prediction?{prediction_id:prediction,target}:{profile,target}))}}>
       <h2>Plan inputs</h2><label>Saved prediction<select value={prediction} onChange={e=>{setPrediction(e.target.value);request.clear()}}>
-      <option value="">Enter a profile</option>{history.data?.items.map(row=><option value={row.id} key={row.id}>{row.student_id.slice(0,8)} · {format(row.score)}</option>)}</select></label>
+      <option value="">Enter a profile</option>{history.data?.items.map(row=><option value={row.id} key={row.id}>{row.student_number} · {format(row.score)}</option>)}</select></label>
       {!prediction&&<><button className="outline inline-space" type="button" onClick={()=>setProfile(samples(features))}>Use sample profile</button>
       <Fields features={features} profile={profile} setProfile={setProfile} prefix="plan"/></>}
       <label className="target">Target score<input type="number" required min="0" max="100" step="any" value={target} onChange={e=>setTarget(e.target.value)}/></label>
@@ -27,4 +27,3 @@ export default function ImprovementPlan(){
       <p className="muted">The scenario estimates model behavior. Actual results can differ.</p></section>
       <section className="card"><h3>Weekly routine</h3><ul className="compact-list">{result.routine.map(item=><li key={item}>{item}</li>)}</ul></section></div>}</div></>
 }
-

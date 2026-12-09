@@ -14,7 +14,7 @@ export function useFilters() {
 export function Filters({filters,update,refresh,items}){
   const change=e=>update({...filters,[e.target.name]:e.target.value})
   return <form className="card filter" onSubmit={e=>{e.preventDefault();refresh()}}>
-    <label className="search"><Search size={16}/><input aria-label="Search student ID" name="search" placeholder="Search student ID" value={filters.search} onChange={change}/></label>
+    <label className="search"><Search size={16}/><input aria-label="Search student ID" name="search" placeholder="Student ID, e.g. 1" value={filters.search} onChange={change}/></label>
     <label>Category<select name="category" value={filters.category} onChange={change}><option value="">All categories</option>{categories.map(c=><option key={c}>{c}</option>)}</select></label>
     <label>Attendance min<input type="number" name="min_attendance" min="0" max="100" value={filters.min_attendance} onChange={change}/></label>
     <label>Attendance max<input type="number" name="max_attendance" min="0" max="100" value={filters.max_attendance} onChange={change}/></label>
@@ -25,12 +25,11 @@ export function Filters({filters,update,refresh,items}){
 export function Records({items,title='Prediction records'}){
   const [selected,setSelected]=useState(null)
   return <section className="card"><h3>{title}</h3>{items.length===0?<p className="muted">No predictions match these filters.</p>:
-    <div className="table-wrap"><table><thead><tr>{['Student','Previous','Attendance','Study / week','Predicted','Category','Details'].map(name=><th key={name}>{name}</th>)}</tr></thead>
-    <tbody>{items.map(item=><tr key={item.id}><td>{item.student_id?.slice(0,8)||'Unstored'} {item.demo&&<span className="demo-tag">Sample</span>}</td>
+    <div className="table-wrap"><table><thead><tr>{['Student ID','Previous','Attendance','Study / week','Predicted','Category','Details'].map(name=><th key={name}>{name}</th>)}</tr></thead>
+    <tbody>{items.map(item=><tr key={item.id}><td>{item.student_number ?? 'Unstored'} {item.demo&&<span className="demo-tag">Sample</span>}</td>
       <td>{format(item.profile.Previous_Scores)}</td><td>{format(item.profile.Attendance)}%</td><td>{format(item.profile.Hours_Studied)} h</td>
       <td><strong>{format(item.score)}</strong></td><td><span className="pill">{item.category}</span></td>
       <td><button className="outline" onClick={()=>setSelected(item)}>View</button></td></tr>)}</tbody></table></div>}
       {selected&&<div className="detail"><button className="outline" onClick={()=>setSelected(null)}>Close details</button><Result result={selected}/></div>}
   </section>
 }
-

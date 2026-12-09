@@ -7,11 +7,13 @@ from .database import Base, Session, engine
 from .routes import prediction, students, analytics, recommendations, simulation, model_info
 from ml.predict import model
 from .services.demo_service import seed_hosted_dashboard
+from .services.student_numbers import backfill_student_numbers
 
 @asynccontextmanager
 async def lifespan(_):
     model()
     Base.metadata.create_all(engine)
+    backfill_student_numbers()
     if public_demo:
         seed_hosted_dashboard()
     yield
@@ -28,6 +30,3 @@ def health():
     with Session() as db:
         db.execute(text("SELECT 1"))
     return dict(status="ok",version=model()["metadata"]["version"],public_demo=public_demo)
-
-
-

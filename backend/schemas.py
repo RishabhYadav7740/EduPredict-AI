@@ -32,6 +32,7 @@ class Plan(BaseModel):
 class PredictionResponse(BaseModel):
     id: str
     student_id: str | None
+    student_number: int | None = None
     profile: Profile
     score: float
     category: str
@@ -51,4 +52,3 @@ class Filters(BaseModel):
     end: date | None = None
     min_attendance: float = Field(default=0, ge=0, le=100)
     max_attendance: float = Field(default=100, ge=0, le=100)
-

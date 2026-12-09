@@ -3,6 +3,7 @@ from backend.database import session
 from backend.models import Prediction
 from backend.schemas import Plan
 from backend.services.prediction_service import estimate, features
+from backend.services.student_numbers import prediction_result
 from ml.predict import score
 from ml.recommendations import alternative
 
@@ -16,7 +17,7 @@ def plan(request: Plan, db=Depends(session)):
         prediction = db.get(Prediction,str(request.prediction_id))
         if not prediction:
             raise HTTPException(404,"Prediction not found.")
-        result = prediction.result
+        result = prediction_result(prediction)
     else:
         result = estimate(request.profile.model_dump())
     scenario = alternative(result["profile"],features())
@@ -27,4 +28,3 @@ def plan(request: Plan, db=Depends(session)):
                          "Tuesday–Thursday · Practice a topic in each scheduled block.",
                          "Friday · Take a short timed quiz and log mistakes.",
                          "Weekend · Review the log and schedule next week's sessions."])
-
