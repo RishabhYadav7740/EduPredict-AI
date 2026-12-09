@@ -11,12 +11,17 @@ export default function ImprovementPlan(){
   const [prediction,setPrediction]=useState('')
   const [target,setTarget]=useState(75)
   const features=fields.data||[]
+  const savedPredictions=history.data?.items||[]
   const result=request.data
   return <><div className="heading"><h1>Personalized improvement plan</h1><p>Build a weekly routine around your academic profile and explore a modeled target score.</p></div>
     <Feedback {...fields}/><Feedback {...history}/>
     <div className="split"><form className="card" onSubmit={e=>{e.preventDefault();request.run(()=>post('/recommendations',prediction?{prediction_id:prediction,target}:{profile,target}))}}>
       <h2>Plan inputs</h2><label>Saved prediction<select value={prediction} onChange={e=>{setPrediction(e.target.value);request.clear()}}>
-      <option value="">Enter a profile</option>{history.data?.items.map(row=><option value={row.id} key={row.id}>{row.student_number} · {format(row.score)}</option>)}</select></label>
+        <option value="">Enter a profile</option>
+        {savedPredictions.length>0&&<optgroup label="Student ID · Predicted marks">
+          {savedPredictions.map(row=><option value={row.id} key={row.id}>{row.student_number} · {format(row.score)}</option>)}
+        </optgroup>}
+      </select></label>
       {!prediction&&<><button className="outline inline-space" type="button" onClick={()=>setProfile(samples(features))}>Use sample profile</button>
       <Fields features={features} profile={profile} setProfile={setProfile} prefix="plan"/></>}
       <label className="target">Target score<input type="number" required min="0" max="100" step="any" value={target} onChange={e=>setTarget(e.target.value)}/></label>
