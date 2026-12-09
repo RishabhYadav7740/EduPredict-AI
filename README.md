@@ -6,6 +6,12 @@ EduPredict AI estimates exam scores from previous marks, attendance, weekly stud
 
 The local workspace includes score prediction, CSV batches, anonymous history, an academic dashboard, historical cohort analysis, a study plan, scenario comparison and a model evaluation dashboard. The hosted demonstration accepts sample profiles and returns temporary estimates.
 
+## Demo
+
+[Live Vercel workspace](https://edupredict-ai-blush.vercel.app/) · [Hosted Swagger UI](https://edupredict-ai-blush.vercel.app/api/docs)
+
+[Dashboard screenshot](reports/screenshots/dashboard.png) · [Prediction screenshot](reports/screenshots/prediction.png) · [Scenario screenshot](reports/screenshots/what-if.png) · [Mobile dark mode](reports/screenshots/mobile-dark.png)
+
 ## Results
 
 The selected model is **Linear Regression**. It was trained on the public [Student Performance Factors dataset](https://www.kaggle.com/datasets/lainguyn123/student-performance-factors). The untouched test set has 991 records. The selected model achieved **1.229 MAE**, **1.877 RMSE** and **0.719 R²**. The nominal 90% conformal interval covered **93.1%** of the test set. See the [evaluation report](reports/evaluation_report.md), [comparison table](models/model_comparison.csv) and [dataset documentation](data/DATASET.md).
@@ -56,4 +62,5 @@ The hosted demo returns predictions without retaining submitted inputs. Any host
 Use public sample data or data you are authorized to process. Keep the local database and environment files out of Git. The dataset's collection process and external validity are undocumented. Predictions and modeled scenarios support educational exploration. Use actual assessment evidence and teacher judgment for grading, admission, scholarships and other consequential academic decisions.
 
 Future work includes external cohort evaluation, richer uncertainty diagnostics and authenticated reporting.
+
 

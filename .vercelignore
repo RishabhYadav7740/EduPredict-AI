@@ -12,3 +12,7 @@ data/processed
 database
 .env
 
+.env.*
+**/.env
+**/.env.*
+data/student_performance.csv
