@@ -1,0 +1,511 @@
+{
+  "info": {
+    "name": "EduPredict AI local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Run against the local API. Set your Postman working directory to the repository root so the CSV fixtures resolve."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "predictionId",
+      "value": ""
+    },
+    {
+      "key": "studentId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Swagger",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/docs"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Predict",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/predict",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"profile\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 85,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  },\n  \"demo\": true\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "pm.collectionVariables.set('predictionId', pm.response.json().id); pm.collectionVariables.set('studentId', pm.response.json().student_id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Invalid attendance",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/predict",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"profile\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 105,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  }\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", () => pm.response.to.have.status(422));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Missing profile",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/predict",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", () => pm.response.to.have.status(422));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Batch",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/predict/batch",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "data/samples/sample_students.csv"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Invalid CSV",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/predict/batch",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "tests/invalid.csv"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", () => pm.response.to.have.status(422));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Students",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/students"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Student details",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/students/{{studentId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/predictions?page=1&size=15"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Prediction detail",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/predictions/{{predictionId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dashboard filters",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/analytics?min_attendance=75"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Historical observations",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/analytics/observations"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sample CSV",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/sample"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Plan",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/recommendations",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"profile\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 85,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  },\n  \"target\": 75\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Plan from history",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/recommendations",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prediction_id\": \"{{predictionId}}\",\n  \"target\": 75\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Compare scenarios",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/what-if",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"baseline\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 85,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  },\n  \"alternative\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 93,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  },\n  \"target\": 75\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.expect(pm.response.json().saved).to.equal(false);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Changed historical grade",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/what-if",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"baseline\": {\n    \"Previous_Scores\": 75,\n    \"Attendance\": 85,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  },\n  \"alternative\": {\n    \"Previous_Scores\": 90,\n    \"Attendance\": 85,\n    \"Hours_Studied\": 20,\n    \"Sleep_Hours\": 7,\n    \"Tutoring_Sessions\": 1,\n    \"Extracurricular_Activities\": \"Yes\"\n  }\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", () => pm.response.to.have.status(422));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Metrics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/model/metrics"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Features",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/model/features"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Metadata",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/model/info"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Demo deletion requires confirmation",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/demo"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 422\", () => pm.response.to.have.status(422));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

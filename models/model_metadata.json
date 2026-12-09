@@ -3,7 +3,7 @@
   "version": "1.0-e8df8c41",
   "records": 6606,
   "features": 6,
-  "trained_at": "2026-12-09T14:00:59.129819+00:00",
+  "trained_at": "2026-12-09T14:09:46.426616+00:00",
   "data_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
   "sklearn": "1.8.0",
   "train_rows": 4624,

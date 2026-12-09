@@ -1,0 +1,12 @@
+.git
+.venv
+.tools
+.runtime
+.env
+**/node_modules
+**/dist
+**/__pycache__
+database/*.sqlite*
+notebooks
+reports
+

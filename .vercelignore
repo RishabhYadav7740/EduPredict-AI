@@ -1,0 +1,14 @@
+.venv
+.tools
+.runtime
+.git
+**/node_modules
+frontend/dist
+reports
+notebooks
+tests
+data/raw
+data/processed
+database
+.env
+
