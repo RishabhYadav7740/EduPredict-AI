@@ -1,0 +1,18 @@
+{
+  "model": "Linear Regression",
+  "version": "1.0-e8df8c41",
+  "records": 6606,
+  "features": 6,
+  "trained_at": "2026-12-09T14:00:59.129819+00:00",
+  "data_sha256": "e8df8c4148ef83fb295ca1c092f2c6ee15272c0a8e3018b769a788ab50e96e97",
+  "sklearn": "1.8.0",
+  "train_rows": 4624,
+  "validation_rows": 495,
+  "test_rows": 991,
+  "source": "https://www.kaggle.com/datasets/lainguyn123/student-performance-factors",
+  "limitations": [
+    "Publisher does not document a representative sampling frame.",
+    "What-if scenarios describe model behavior and do not establish causal effects.",
+    "A split-conformal interval estimates marginal coverage for similar records."
+  ]
+}

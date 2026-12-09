@@ -1,0 +1,71 @@
+[
+  {
+    "key": "Previous_Scores",
+    "label": "Previous exam score",
+    "unit": "points",
+    "min": 0,
+    "max": 100,
+    "sample": 75,
+    "training_min": 50.0,
+    "training_max": 100.0,
+    "options": null
+  },
+  {
+    "key": "Attendance",
+    "label": "Attendance",
+    "unit": "%",
+    "min": 0,
+    "max": 100,
+    "sample": 85,
+    "training_min": 60.0,
+    "training_max": 100.0,
+    "options": null
+  },
+  {
+    "key": "Hours_Studied",
+    "label": "Study hours",
+    "unit": "hours/week",
+    "min": 0,
+    "max": 100,
+    "sample": 20,
+    "training_min": 1.0,
+    "training_max": 44.0,
+    "options": null
+  },
+  {
+    "key": "Sleep_Hours",
+    "label": "Sleep",
+    "unit": "hours/night",
+    "min": 0,
+    "max": 24,
+    "sample": 7,
+    "training_min": 4.0,
+    "training_max": 10.0,
+    "options": null
+  },
+  {
+    "key": "Tutoring_Sessions",
+    "label": "Tutoring",
+    "unit": "sessions/month",
+    "min": 0,
+    "max": 30,
+    "sample": 1,
+    "training_min": 0.0,
+    "training_max": 8.0,
+    "options": null
+  },
+  {
+    "key": "Extracurricular_Activities",
+    "label": "Extracurricular activities",
+    "unit": "choice",
+    "min": null,
+    "max": null,
+    "sample": "Yes",
+    "training_min": null,
+    "training_max": null,
+    "options": [
+      "Yes",
+      "No"
+    ]
+  }
+]

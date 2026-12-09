@@ -1,0 +1,5119 @@
+{
+  "model": "Linear Regression",
+  "cv_mae": 1.3154688845103621,
+  "validation_mae": 1.2774208619816578,
+  "mae": 1.2292268805042492,
+  "mse": 3.524136298491387,
+  "rmse": 1.8772683075392784,
+  "median_ae": 0.9748309164225333,
+  "r2": 0.7188855431784196,
+  "latency_ms_per_row": 0.007039051494485014,
+  "comparison": [
+    {
+      "model": "Dummy",
+      "cv_mae": 2.838889902889903,
+      "validation_mae": 2.775757575757576,
+      "mae": 2.7608476286579213,
+      "mse": 12.538849646821392,
+      "rmse": 3.541023813365478,
+      "median_ae": 2.0,
+      "r2": -0.00020305943972176443,
+      "latency_ms_per_row": 0.006930070600775939
+    },
+    {
+      "model": "Linear Regression",
+      "cv_mae": 1.3154688845103621,
+      "validation_mae": 1.2774208619816578,
+      "mae": 1.2292268805042492,
+      "mse": 3.524136298491387,
+      "rmse": 1.8772683075392784,
+      "median_ae": 0.9748309164225333,
+      "r2": 0.7188855431784196,
+      "latency_ms_per_row": 0.007039051494485014
+    },
+    {
+      "model": "Ridge",
+      "cv_mae": 1.315469821508696,
+      "validation_mae": 1.2774006406358651,
+      "mae": 1.2292215545844274,
+      "mse": 3.524052898608442,
+      "rmse": 1.877246094311676,
+      "median_ae": 0.9750682608306676,
+      "r2": 0.718892195847558,
+      "latency_ms_per_row": 0.007985771904341448
+    },
+    {
+      "model": "Decision Tree",
+      "cv_mae": 1.643419530984319,
+      "validation_mae": 1.5404136117401348,
+      "mae": 1.5184613663757678,
+      "mse": 4.805938088812309,
+      "rmse": 2.1922449883195787,
+      "median_ae": 1.2108843537414913,
+      "r2": 0.6166383587567368,
+      "latency_ms_per_row": 0.006025933411994838
+    },
+    {
+      "model": "Random Forest",
+      "cv_mae": 1.4473404410275275,
+      "validation_mae": 1.3467085236319456,
+      "mae": 1.3183930041378638,
+      "mse": 3.8803868751429285,
+      "rmse": 1.969869760959574,
+      "median_ae": 1.0564676434676414,
+      "r2": 0.6904680306688598,
+      "latency_ms_per_row": 0.07787346117448449
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_mae": 1.3809304249598573,
+      "validation_mae": 1.3051740245076007,
+      "mae": 1.299973396449059,
+      "mse": 3.7930356522976747,
+      "rmse": 1.9475717322598607,
+      "median_ae": 1.0554790144397117,
+      "r2": 0.6974358915808669,
+      "latency_ms_per_row": 0.007100908205995767
+    },
+    {
+      "model": "XGBoost",
+      "cv_mae": 1.4277814149856567,
+      "validation_mae": 1.3895071744918823,
+      "mae": 1.3279494047164917,
+      "mse": 3.913982629776001,
+      "rmse": 1.9783787882445567,
+      "median_ae": 1.11285400390625,
+      "r2": 0.687788188457489,
+      "latency_ms_per_row": 0.007687184694631911
+    },
+    {
+      "model": "Ridge with interaction",
+      "cv_mae": 1.3161423392443918,
+      "validation_mae": 1.2792828624153447,
+      "mae": 1.2293349101637365,
+      "mse": 3.5207652370169815,
+      "rmse": 1.8763702291970477,
+      "median_ae": 0.9647795519575766,
+      "r2": 0.7191544471126106,
+      "latency_ms_per_row": 0.00800898078477572
+    },
+    {
+      "model": "Ridge tuned",
+      "cv_mae": 1.3154688851793286,
+      "validation_mae": 1.2774208417548167,
+      "mae": 1.229226875176459,
+      "mse": 3.524136214600019,
+      "rmse": 1.8772682851952778,
+      "median_ae": 0.9748311537940992,
+      "r2": 0.7188855498702935,
+      "latency_ms_per_row": 0.009291523686440062
+    }
+  ],
+  "interval": {
+    "nominal": 0.9,
+    "radius": 2.56197800693748,
+    "coverage": 0.9313824419778002,
+    "calibration_rows": 496,
+    "test_rows": 991
+  },
+  "points": [
+    {
+      "actual": 68,
+      "predicted": 69.233,
+      "residual": -1.233
+    },
+    {
+      "actual": 74,
+      "predicted": 73.728,
+      "residual": 0.272
+    },
+    {
+      "actual": 66,
+      "predicted": 65.648,
+      "residual": 0.352
+    },
+    {
+      "actual": 66,
+      "predicted": 67.598,
+      "residual": -1.598
+    },
+    {
+      "actual": 64,
+      "predicted": 63.489,
+      "residual": 0.511
+    },
+    {
+      "actual": 67,
+      "predicted": 67.064,
+      "residual": -0.064
+    },
+    {
+      "actual": 62,
+      "predicted": 62.018,
+      "residual": -0.018
+    },
+    {
+      "actual": 65,
+      "predicted": 65.765,
+      "residual": -0.765
+    },
+    {
+      "actual": 61,
+      "predicted": 61.928,
+      "residual": -0.928
+    },
+    {
+      "actual": 62,
+      "predicted": 62.584,
+      "residual": -0.584
+    },
+    {
+      "actual": 70,
+      "predicted": 68.905,
+      "residual": 1.095
+    },
+    {
+      "actual": 63,
+      "predicted": 64.534,
+      "residual": -1.534
+    },
+    {
+      "actual": 65,
+      "predicted": 64.698,
+      "residual": 0.302
+    },
+    {
+      "actual": 65,
+      "predicted": 66.197,
+      "residual": -1.197
+    },
+    {
+      "actual": 66,
+      "predicted": 66.519,
+      "residual": -0.519
+    },
+    {
+      "actual": 61,
+      "predicted": 63.921,
+      "residual": -2.921
+    },
+    {
+      "actual": 63,
+      "predicted": 64.268,
+      "residual": -1.268
+    },
+    {
+      "actual": 70,
+      "predicted": 71.763,
+      "residual": -1.763
+    },
+    {
+      "actual": 62,
+      "predicted": 65.223,
+      "residual": -3.223
+    },
+    {
+      "actual": 69,
+      "predicted": 68.203,
+      "residual": 0.797
+    },
+    {
+      "actual": 71,
+      "predicted": 68.758,
+      "residual": 2.242
+    },
+    {
+      "actual": 65,
+      "predicted": 64.641,
+      "residual": 0.359
+    },
+    {
+      "actual": 62,
+      "predicted": 62.361,
+      "residual": -0.361
+    },
+    {
+      "actual": 69,
+      "predicted": 67.398,
+      "residual": 1.602
+    },
+    {
+      "actual": 71,
+      "predicted": 70.486,
+      "residual": 0.514
+    },
+    {
+      "actual": 61,
+      "predicted": 63.541,
+      "residual": -2.541
+    },
+    {
+      "actual": 73,
+      "predicted": 72.142,
+      "residual": 0.858
+    },
+    {
+      "actual": 73,
+      "predicted": 73.622,
+      "residual": -0.622
+    },
+    {
+      "actual": 68,
+      "predicted": 68.703,
+      "residual": -0.703
+    },
+    {
+      "actual": 67,
+      "predicted": 62.623,
+      "residual": 4.377
+    },
+    {
+      "actual": 60,
+      "predicted": 62.555,
+      "residual": -2.555
+    },
+    {
+      "actual": 66,
+      "predicted": 65.149,
+      "residual": 0.851
+    },
+    {
+      "actual": 67,
+      "predicted": 68.203,
+      "residual": -1.203
+    },
+    {
+      "actual": 67,
+      "predicted": 64.219,
+      "residual": 2.781
+    },
+    {
+      "actual": 64,
+      "predicted": 65.545,
+      "residual": -1.545
+    },
+    {
+      "actual": 66,
+      "predicted": 65.134,
+      "residual": 0.866
+    },
+    {
+      "actual": 71,
+      "predicted": 72.452,
+      "residual": -1.452
+    },
+    {
+      "actual": 68,
+      "predicted": 70.775,
+      "residual": -2.775
+    },
+    {
+      "actual": 67,
+      "predicted": 66.339,
+      "residual": 0.661
+    },
+    {
+      "actual": 69,
+      "predicted": 67.633,
+      "residual": 1.367
+    },
+    {
+      "actual": 70,
+      "predicted": 68.946,
+      "residual": 1.054
+    },
+    {
+      "actual": 66,
+      "predicted": 67.003,
+      "residual": -1.003
+    },
+    {
+      "actual": 69,
+      "predicted": 68.372,
+      "residual": 0.628
+    },
+    {
+      "actual": 63,
+      "predicted": 63.829,
+      "residual": -0.829
+    },
+    {
+      "actual": 60,
+      "predicted": 62.396,
+      "residual": -2.396
+    },
+    {
+      "actual": 68,
+      "predicted": 69.944,
+      "residual": -1.944
+    },
+    {
+      "actual": 64,
+      "predicted": 66.522,
+      "residual": -2.522
+    },
+    {
+      "actual": 62,
+      "predicted": 62.293,
+      "residual": -0.293
+    },
+    {
+      "actual": 62,
+      "predicted": 61.921,
+      "residual": 0.079
+    },
+    {
+      "actual": 69,
+      "predicted": 66.693,
+      "residual": 2.307
+    },
+    {
+      "actual": 70,
+      "predicted": 69.668,
+      "residual": 0.332
+    },
+    {
+      "actual": 66,
+      "predicted": 65.961,
+      "residual": 0.039
+    },
+    {
+      "actual": 62,
+      "predicted": 64.31,
+      "residual": -2.31
+    },
+    {
+      "actual": 75,
+      "predicted": 74.091,
+      "residual": 0.909
+    },
+    {
+      "actual": 68,
+      "predicted": 68.736,
+      "residual": -0.736
+    },
+    {
+      "actual": 61,
+      "predicted": 63.306,
+      "residual": -2.306
+    },
+    {
+      "actual": 68,
+      "predicted": 67.203,
+      "residual": 0.797
+    },
+    {
+      "actual": 68,
+      "predicted": 67.383,
+      "residual": 0.617
+    },
+    {
+      "actual": 65,
+      "predicted": 68.598,
+      "residual": -3.598
+    },
+    {
+      "actual": 70,
+      "predicted": 69.65,
+      "residual": 0.35
+    },
+    {
+      "actual": 71,
+      "predicted": 71.605,
+      "residual": -0.605
+    },
+    {
+      "actual": 66,
+      "predicted": 65.877,
+      "residual": 0.123
+    },
+    {
+      "actual": 69,
+      "predicted": 68.351,
+      "residual": 0.649
+    },
+    {
+      "actual": 71,
+      "predicted": 73.112,
+      "residual": -2.112
+    },
+    {
+      "actual": 72,
+      "predicted": 70.727,
+      "residual": 1.273
+    },
+    {
+      "actual": 62,
+      "predicted": 63.025,
+      "residual": -1.025
+    },
+    {
+      "actual": 61,
+      "predicted": 63.454,
+      "residual": -2.454
+    },
+    {
+      "actual": 69,
+      "predicted": 68.84,
+      "residual": 0.16
+    },
+    {
+      "actual": 66,
+      "predicted": 66.002,
+      "residual": -0.002
+    },
+    {
+      "actual": 67,
+      "predicted": 65.268,
+      "residual": 1.732
+    },
+    {
+      "actual": 66,
+      "predicted": 65.651,
+      "residual": 0.349
+    },
+    {
+      "actual": 67,
+      "predicted": 68.174,
+      "residual": -1.174
+    },
+    {
+      "actual": 70,
+      "predicted": 69.255,
+      "residual": 0.745
+    },
+    {
+      "actual": 70,
+      "predicted": 70.036,
+      "residual": -0.036
+    },
+    {
+      "actual": 67,
+      "predicted": 67.032,
+      "residual": -0.032
+    },
+    {
+      "actual": 69,
+      "predicted": 66.875,
+      "residual": 2.125
+    },
+    {
+      "actual": 69,
+      "predicted": 70.712,
+      "residual": -1.712
+    },
+    {
+      "actual": 66,
+      "predicted": 66.077,
+      "residual": -0.077
+    },
+    {
+      "actual": 68,
+      "predicted": 67.399,
+      "residual": 0.601
+    },
+    {
+      "actual": 68,
+      "predicted": 67.319,
+      "residual": 0.681
+    },
+    {
+      "actual": 68,
+      "predicted": 68.504,
+      "residual": -0.504
+    },
+    {
+      "actual": 66,
+      "predicted": 65.828,
+      "residual": 0.172
+    },
+    {
+      "actual": 60,
+      "predicted": 61.161,
+      "residual": -1.161
+    },
+    {
+      "actual": 70,
+      "predicted": 68.226,
+      "residual": 1.774
+    },
+    {
+      "actual": 68,
+      "predicted": 69.235,
+      "residual": -1.235
+    },
+    {
+      "actual": 70,
+      "predicted": 70.527,
+      "residual": -0.527
+    },
+    {
+      "actual": 67,
+      "predicted": 67.581,
+      "residual": -0.581
+    },
+    {
+      "actual": 66,
+      "predicted": 66.699,
+      "residual": -0.699
+    },
+    {
+      "actual": 63,
+      "predicted": 65.51,
+      "residual": -2.51
+    },
+    {
+      "actual": 67,
+      "predicted": 68.799,
+      "residual": -1.799
+    },
+    {
+      "actual": 68,
+      "predicted": 67.691,
+      "residual": 0.309
+    },
+    {
+      "actual": 64,
+      "predicted": 65.54,
+      "residual": -1.54
+    },
+    {
+      "actual": 66,
+      "predicted": 68.056,
+      "residual": -2.056
+    },
+    {
+      "actual": 70,
+      "predicted": 70.092,
+      "residual": -0.092
+    },
+    {
+      "actual": 70,
+      "predicted": 69.585,
+      "residual": 0.415
+    },
+    {
+      "actual": 61,
+      "predicted": 62.036,
+      "residual": -1.036
+    },
+    {
+      "actual": 66,
+      "predicted": 65.237,
+      "residual": 0.763
+    },
+    {
+      "actual": 59,
+      "predicted": 62.084,
+      "residual": -3.084
+    },
+    {
+      "actual": 72,
+      "predicted": 72.734,
+      "residual": -0.734
+    },
+    {
+      "actual": 65,
+      "predicted": 64.722,
+      "residual": 0.278
+    },
+    {
+      "actual": 65,
+      "predicted": 65.696,
+      "residual": -0.696
+    },
+    {
+      "actual": 65,
+      "predicted": 65.454,
+      "residual": -0.454
+    },
+    {
+      "actual": 61,
+      "predicted": 62.98,
+      "residual": -1.98
+    },
+    {
+      "actual": 69,
+      "predicted": 68.247,
+      "residual": 0.753
+    },
+    {
+      "actual": 63,
+      "predicted": 65.351,
+      "residual": -2.351
+    },
+    {
+      "actual": 69,
+      "predicted": 68.363,
+      "residual": 0.637
+    },
+    {
+      "actual": 71,
+      "predicted": 67.753,
+      "residual": 3.247
+    },
+    {
+      "actual": 65,
+      "predicted": 64.875,
+      "residual": 0.125
+    },
+    {
+      "actual": 64,
+      "predicted": 63.341,
+      "residual": 0.659
+    },
+    {
+      "actual": 65,
+      "predicted": 64.519,
+      "residual": 0.481
+    },
+    {
+      "actual": 57,
+      "predicted": 59.809,
+      "residual": -2.809
+    },
+    {
+      "actual": 64,
+      "predicted": 66.67,
+      "residual": -2.67
+    },
+    {
+      "actual": 72,
+      "predicted": 70.7,
+      "residual": 1.3
+    },
+    {
+      "actual": 67,
+      "predicted": 67.25,
+      "residual": -0.25
+    },
+    {
+      "actual": 67,
+      "predicted": 65.371,
+      "residual": 1.629
+    },
+    {
+      "actual": 65,
+      "predicted": 63.532,
+      "residual": 1.468
+    },
+    {
+      "actual": 67,
+      "predicted": 65.701,
+      "residual": 1.299
+    },
+    {
+      "actual": 66,
+      "predicted": 65.978,
+      "residual": 0.022
+    },
+    {
+      "actual": 72,
+      "predicted": 73.602,
+      "residual": -1.602
+    },
+    {
+      "actual": 71,
+      "predicted": 70.547,
+      "residual": 0.453
+    },
+    {
+      "actual": 68,
+      "predicted": 66.488,
+      "residual": 1.512
+    },
+    {
+      "actual": 76,
+      "predicted": 74.326,
+      "residual": 1.674
+    },
+    {
+      "actual": 71,
+      "predicted": 70.486,
+      "residual": 0.514
+    },
+    {
+      "actual": 61,
+      "predicted": 61.539,
+      "residual": -0.539
+    },
+    {
+      "actual": 70,
+      "predicted": 69.771,
+      "residual": 0.229
+    },
+    {
+      "actual": 73,
+      "predicted": 69.553,
+      "residual": 3.447
+    },
+    {
+      "actual": 70,
+      "predicted": 70.928,
+      "residual": -0.928
+    },
+    {
+      "actual": 71,
+      "predicted": 70.35,
+      "residual": 0.65
+    },
+    {
+      "actual": 70,
+      "predicted": 69.652,
+      "residual": 0.348
+    },
+    {
+      "actual": 72,
+      "predicted": 72.191,
+      "residual": -0.191
+    },
+    {
+      "actual": 70,
+      "predicted": 69.779,
+      "residual": 0.221
+    },
+    {
+      "actual": 67,
+      "predicted": 67.058,
+      "residual": -0.058
+    },
+    {
+      "actual": 65,
+      "predicted": 65.238,
+      "residual": -0.238
+    },
+    {
+      "actual": 67,
+      "predicted": 66.678,
+      "residual": 0.322
+    },
+    {
+      "actual": 65,
+      "predicted": 65.878,
+      "residual": -0.878
+    },
+    {
+      "actual": 65,
+      "predicted": 66.001,
+      "residual": -1.001
+    },
+    {
+      "actual": 67,
+      "predicted": 65.488,
+      "residual": 1.512
+    },
+    {
+      "actual": 93,
+      "predicted": 66.845,
+      "residual": 26.155
+    },
+    {
+      "actual": 68,
+      "predicted": 66.785,
+      "residual": 1.215
+    },
+    {
+      "actual": 65,
+      "predicted": 65.94,
+      "residual": -0.94
+    },
+    {
+      "actual": 65,
+      "predicted": 63.846,
+      "residual": 1.154
+    },
+    {
+      "actual": 66,
+      "predicted": 67.209,
+      "residual": -1.209
+    },
+    {
+      "actual": 67,
+      "predicted": 66.532,
+      "residual": 0.468
+    },
+    {
+      "actual": 68,
+      "predicted": 69.734,
+      "residual": -1.734
+    },
+    {
+      "actual": 68,
+      "predicted": 67.136,
+      "residual": 0.864
+    },
+    {
+      "actual": 66,
+      "predicted": 65.899,
+      "residual": 0.101
+    },
+    {
+      "actual": 69,
+      "predicted": 67.819,
+      "residual": 1.181
+    },
+    {
+      "actual": 65,
+      "predicted": 63.781,
+      "residual": 1.219
+    },
+    {
+      "actual": 68,
+      "predicted": 65.612,
+      "residual": 2.388
+    },
+    {
+      "actual": 71,
+      "predicted": 72.379,
+      "residual": -1.379
+    },
+    {
+      "actual": 73,
+      "predicted": 70.011,
+      "residual": 2.989
+    },
+    {
+      "actual": 65,
+      "predicted": 66.229,
+      "residual": -1.229
+    },
+    {
+      "actual": 68,
+      "predicted": 66.425,
+      "residual": 1.575
+    },
+    {
+      "actual": 70,
+      "predicted": 69.701,
+      "residual": 0.299
+    },
+    {
+      "actual": 73,
+      "predicted": 72.371,
+      "residual": 0.629
+    },
+    {
+      "actual": 61,
+      "predicted": 61.683,
+      "residual": -0.683
+    },
+    {
+      "actual": 65,
+      "predicted": 67.513,
+      "residual": -2.513
+    },
+    {
+      "actual": 67,
+      "predicted": 66.566,
+      "residual": 0.434
+    },
+    {
+      "actual": 65,
+      "predicted": 66.554,
+      "residual": -1.554
+    },
+    {
+      "actual": 68,
+      "predicted": 68.902,
+      "residual": -0.902
+    },
+    {
+      "actual": 67,
+      "predicted": 66.392,
+      "residual": 0.608
+    },
+    {
+      "actual": 80,
+      "predicted": 63.065,
+      "residual": 16.935
+    },
+    {
+      "actual": 68,
+      "predicted": 69.66,
+      "residual": -1.66
+    },
+    {
+      "actual": 65,
+      "predicted": 63.865,
+      "residual": 1.135
+    },
+    {
+      "actual": 69,
+      "predicted": 70.05,
+      "residual": -1.05
+    },
+    {
+      "actual": 71,
+      "predicted": 69.424,
+      "residual": 1.576
+    },
+    {
+      "actual": 63,
+      "predicted": 62.624,
+      "residual": 0.376
+    },
+    {
+      "actual": 68,
+      "predicted": 66.591,
+      "residual": 1.409
+    },
+    {
+      "actual": 64,
+      "predicted": 64.769,
+      "residual": -0.769
+    },
+    {
+      "actual": 68,
+      "predicted": 66.887,
+      "residual": 1.113
+    },
+    {
+      "actual": 71,
+      "predicted": 67.992,
+      "residual": 3.008
+    },
+    {
+      "actual": 68,
+      "predicted": 65.679,
+      "residual": 2.321
+    },
+    {
+      "actual": 62,
+      "predicted": 63.2,
+      "residual": -1.2
+    },
+    {
+      "actual": 67,
+      "predicted": 68.336,
+      "residual": -1.336
+    },
+    {
+      "actual": 63,
+      "predicted": 65.569,
+      "residual": -2.569
+    },
+    {
+      "actual": 68,
+      "predicted": 68.468,
+      "residual": -0.468
+    },
+    {
+      "actual": 61,
+      "predicted": 63.646,
+      "residual": -2.646
+    },
+    {
+      "actual": 71,
+      "predicted": 69.677,
+      "residual": 1.323
+    },
+    {
+      "actual": 65,
+      "predicted": 65.656,
+      "residual": -0.656
+    },
+    {
+      "actual": 66,
+      "predicted": 66.807,
+      "residual": -0.807
+    },
+    {
+      "actual": 71,
+      "predicted": 71.412,
+      "residual": -0.412
+    },
+    {
+      "actual": 64,
+      "predicted": 66.118,
+      "residual": -2.118
+    },
+    {
+      "actual": 64,
+      "predicted": 63.594,
+      "residual": 0.406
+    },
+    {
+      "actual": 67,
+      "predicted": 65.879,
+      "residual": 1.121
+    },
+    {
+      "actual": 67,
+      "predicted": 68.227,
+      "residual": -1.227
+    },
+    {
+      "actual": 71,
+      "predicted": 70.883,
+      "residual": 0.117
+    },
+    {
+      "actual": 63,
+      "predicted": 62.112,
+      "residual": 0.888
+    },
+    {
+      "actual": 71,
+      "predicted": 69.158,
+      "residual": 1.842
+    },
+    {
+      "actual": 64,
+      "predicted": 64.381,
+      "residual": -0.381
+    },
+    {
+      "actual": 62,
+      "predicted": 61.545,
+      "residual": 0.455
+    },
+    {
+      "actual": 65,
+      "predicted": 65.297,
+      "residual": -0.297
+    },
+    {
+      "actual": 72,
+      "predicted": 70.157,
+      "residual": 1.843
+    },
+    {
+      "actual": 75,
+      "predicted": 75.455,
+      "residual": -0.455
+    },
+    {
+      "actual": 68,
+      "predicted": 66.482,
+      "residual": 1.518
+    },
+    {
+      "actual": 67,
+      "predicted": 66.537,
+      "residual": 0.463
+    },
+    {
+      "actual": 70,
+      "predicted": 69.342,
+      "residual": 0.658
+    },
+    {
+      "actual": 75,
+      "predicted": 74.999,
+      "residual": 0.001
+    },
+    {
+      "actual": 68,
+      "predicted": 66.208,
+      "residual": 1.792
+    },
+    {
+      "actual": 59,
+      "predicted": 61.205,
+      "residual": -2.205
+    },
+    {
+      "actual": 66,
+      "predicted": 68.233,
+      "residual": -2.233
+    },
+    {
+      "actual": 67,
+      "predicted": 67.423,
+      "residual": -0.423
+    },
+    {
+      "actual": 62,
+      "predicted": 61.746,
+      "residual": 0.254
+    },
+    {
+      "actual": 68,
+      "predicted": 70.073,
+      "residual": -2.073
+    },
+    {
+      "actual": 62,
+      "predicted": 61.846,
+      "residual": 0.154
+    },
+    {
+      "actual": 70,
+      "predicted": 70.602,
+      "residual": -0.602
+    },
+    {
+      "actual": 61,
+      "predicted": 62.425,
+      "residual": -1.425
+    },
+    {
+      "actual": 64,
+      "predicted": 63.356,
+      "residual": 0.644
+    },
+    {
+      "actual": 65,
+      "predicted": 66.51,
+      "residual": -1.51
+    },
+    {
+      "actual": 69,
+      "predicted": 69.681,
+      "residual": -0.681
+    },
+    {
+      "actual": 66,
+      "predicted": 65.758,
+      "residual": 0.242
+    },
+    {
+      "actual": 66,
+      "predicted": 63.373,
+      "residual": 2.627
+    },
+    {
+      "actual": 69,
+      "predicted": 68.339,
+      "residual": 0.661
+    },
+    {
+      "actual": 68,
+      "predicted": 68.985,
+      "residual": -0.985
+    },
+    {
+      "actual": 66,
+      "predicted": 65.409,
+      "residual": 0.591
+    },
+    {
+      "actual": 69,
+      "predicted": 69.233,
+      "residual": -0.233
+    },
+    {
+      "actual": 66,
+      "predicted": 65.382,
+      "residual": 0.618
+    },
+    {
+      "actual": 64,
+      "predicted": 64.76,
+      "residual": -0.76
+    },
+    {
+      "actual": 71,
+      "predicted": 72.787,
+      "residual": -1.787
+    },
+    {
+      "actual": 66,
+      "predicted": 65.923,
+      "residual": 0.077
+    },
+    {
+      "actual": 68,
+      "predicted": 68.386,
+      "residual": -0.386
+    },
+    {
+      "actual": 66,
+      "predicted": 63.99,
+      "residual": 2.01
+    },
+    {
+      "actual": 67,
+      "predicted": 66.247,
+      "residual": 0.753
+    },
+    {
+      "actual": 69,
+      "predicted": 68.021,
+      "residual": 0.979
+    },
+    {
+      "actual": 67,
+      "predicted": 65.613,
+      "residual": 1.387
+    },
+    {
+      "actual": 72,
+      "predicted": 70.113,
+      "residual": 1.887
+    },
+    {
+      "actual": 62,
+      "predicted": 63.673,
+      "residual": -1.673
+    },
+    {
+      "actual": 68,
+      "predicted": 69.402,
+      "residual": -1.402
+    },
+    {
+      "actual": 68,
+      "predicted": 67.517,
+      "residual": 0.483
+    },
+    {
+      "actual": 71,
+      "predicted": 71.542,
+      "residual": -0.542
+    },
+    {
+      "actual": 68,
+      "predicted": 66.867,
+      "residual": 1.133
+    },
+    {
+      "actual": 67,
+      "predicted": 66.735,
+      "residual": 0.265
+    },
+    {
+      "actual": 69,
+      "predicted": 68.778,
+      "residual": 0.222
+    },
+    {
+      "actual": 65,
+      "predicted": 64.175,
+      "residual": 0.825
+    },
+    {
+      "actual": 67,
+      "predicted": 67.345,
+      "residual": -0.345
+    },
+    {
+      "actual": 74,
+      "predicted": 72.777,
+      "residual": 1.223
+    },
+    {
+      "actual": 68,
+      "predicted": 69.231,
+      "residual": -1.231
+    },
+    {
+      "actual": 68,
+      "predicted": 67.401,
+      "residual": 0.599
+    },
+    {
+      "actual": 70,
+      "predicted": 71.059,
+      "residual": -1.059
+    },
+    {
+      "actual": 65,
+      "predicted": 67.886,
+      "residual": -2.886
+    },
+    {
+      "actual": 66,
+      "predicted": 66.663,
+      "residual": -0.663
+    },
+    {
+      "actual": 64,
+      "predicted": 66.44,
+      "residual": -2.44
+    },
+    {
+      "actual": 68,
+      "predicted": 68.719,
+      "residual": -0.719
+    },
+    {
+      "actual": 65,
+      "predicted": 66.187,
+      "residual": -1.187
+    },
+    {
+      "actual": 69,
+      "predicted": 68.928,
+      "residual": 0.072
+    },
+    {
+      "actual": 64,
+      "predicted": 64.927,
+      "residual": -0.927
+    },
+    {
+      "actual": 66,
+      "predicted": 65.471,
+      "residual": 0.529
+    },
+    {
+      "actual": 72,
+      "predicted": 69.448,
+      "residual": 2.552
+    },
+    {
+      "actual": 67,
+      "predicted": 69.423,
+      "residual": -2.423
+    },
+    {
+      "actual": 66,
+      "predicted": 64.46,
+      "residual": 1.54
+    },
+    {
+      "actual": 65,
+      "predicted": 64.089,
+      "residual": 0.911
+    },
+    {
+      "actual": 65,
+      "predicted": 64.837,
+      "residual": 0.163
+    },
+    {
+      "actual": 67,
+      "predicted": 67.244,
+      "residual": -0.244
+    },
+    {
+      "actual": 69,
+      "predicted": 65.611,
+      "residual": 3.389
+    },
+    {
+      "actual": 65,
+      "predicted": 62.365,
+      "residual": 2.635
+    },
+    {
+      "actual": 71,
+      "predicted": 70.465,
+      "residual": 0.535
+    },
+    {
+      "actual": 67,
+      "predicted": 66.599,
+      "residual": 0.401
+    },
+    {
+      "actual": 69,
+      "predicted": 67.837,
+      "residual": 1.163
+    },
+    {
+      "actual": 69,
+      "predicted": 71.016,
+      "residual": -2.016
+    },
+    {
+      "actual": 67,
+      "predicted": 66.469,
+      "residual": 0.531
+    },
+    {
+      "actual": 65,
+      "predicted": 66.903,
+      "residual": -1.903
+    },
+    {
+      "actual": 66,
+      "predicted": 65.678,
+      "residual": 0.322
+    },
+    {
+      "actual": 62,
+      "predicted": 63.983,
+      "residual": -1.983
+    },
+    {
+      "actual": 73,
+      "predicted": 72.35,
+      "residual": 0.65
+    },
+    {
+      "actual": 72,
+      "predicted": 71.662,
+      "residual": 0.338
+    },
+    {
+      "actual": 67,
+      "predicted": 67.26,
+      "residual": -0.26
+    },
+    {
+      "actual": 66,
+      "predicted": 64.2,
+      "residual": 1.8
+    },
+    {
+      "actual": 68,
+      "predicted": 65.866,
+      "residual": 2.134
+    },
+    {
+      "actual": 65,
+      "predicted": 66.979,
+      "residual": -1.979
+    },
+    {
+      "actual": 70,
+      "predicted": 69.491,
+      "residual": 0.509
+    },
+    {
+      "actual": 65,
+      "predicted": 66.346,
+      "residual": -1.346
+    },
+    {
+      "actual": 68,
+      "predicted": 66.556,
+      "residual": 1.444
+    },
+    {
+      "actual": 65,
+      "predicted": 63.063,
+      "residual": 1.937
+    },
+    {
+      "actual": 72,
+      "predicted": 68.321,
+      "residual": 3.679
+    },
+    {
+      "actual": 66,
+      "predicted": 66.674,
+      "residual": -0.674
+    },
+    {
+      "actual": 65,
+      "predicted": 66.215,
+      "residual": -1.215
+    },
+    {
+      "actual": 67,
+      "predicted": 67.986,
+      "residual": -0.986
+    },
+    {
+      "actual": 65,
+      "predicted": 64.396,
+      "residual": 0.604
+    },
+    {
+      "actual": 63,
+      "predicted": 64.704,
+      "residual": -1.704
+    },
+    {
+      "actual": 75,
+      "predicted": 72.192,
+      "residual": 2.808
+    },
+    {
+      "actual": 65,
+      "predicted": 65.933,
+      "residual": -0.933
+    },
+    {
+      "actual": 65,
+      "predicted": 63.942,
+      "residual": 1.058
+    },
+    {
+      "actual": 62,
+      "predicted": 61.881,
+      "residual": 0.119
+    },
+    {
+      "actual": 65,
+      "predicted": 63.317,
+      "residual": 1.683
+    },
+    {
+      "actual": 66,
+      "predicted": 65.821,
+      "residual": 0.179
+    },
+    {
+      "actual": 68,
+      "predicted": 69.127,
+      "residual": -1.127
+    },
+    {
+      "actual": 64,
+      "predicted": 64.102,
+      "residual": -0.102
+    },
+    {
+      "actual": 71,
+      "predicted": 71.029,
+      "residual": -0.029
+    },
+    {
+      "actual": 70,
+      "predicted": 70.269,
+      "residual": -0.269
+    },
+    {
+      "actual": 63,
+      "predicted": 66.286,
+      "residual": -3.286
+    },
+    {
+      "actual": 62,
+      "predicted": 62.894,
+      "residual": -0.894
+    },
+    {
+      "actual": 66,
+      "predicted": 66.855,
+      "residual": -0.855
+    },
+    {
+      "actual": 71,
+      "predicted": 71.335,
+      "residual": -0.335
+    },
+    {
+      "actual": 72,
+      "predicted": 72.857,
+      "residual": -0.857
+    },
+    {
+      "actual": 76,
+      "predicted": 76.502,
+      "residual": -0.502
+    },
+    {
+      "actual": 62,
+      "predicted": 62.819,
+      "residual": -0.819
+    },
+    {
+      "actual": 67,
+      "predicted": 66.87,
+      "residual": 0.13
+    },
+    {
+      "actual": 64,
+      "predicted": 65.243,
+      "residual": -1.243
+    },
+    {
+      "actual": 69,
+      "predicted": 70.074,
+      "residual": -1.074
+    },
+    {
+      "actual": 70,
+      "predicted": 70.087,
+      "residual": -0.087
+    },
+    {
+      "actual": 64,
+      "predicted": 65.468,
+      "residual": -1.468
+    },
+    {
+      "actual": 65,
+      "predicted": 65.121,
+      "residual": -0.121
+    },
+    {
+      "actual": 62,
+      "predicted": 63.838,
+      "residual": -1.838
+    },
+    {
+      "actual": 66,
+      "predicted": 66.402,
+      "residual": -0.402
+    },
+    {
+      "actual": 69,
+      "predicted": 67.597,
+      "residual": 1.403
+    },
+    {
+      "actual": 68,
+      "predicted": 68.72,
+      "residual": -0.72
+    },
+    {
+      "actual": 67,
+      "predicted": 65.581,
+      "residual": 1.419
+    },
+    {
+      "actual": 69,
+      "predicted": 67.94,
+      "residual": 1.06
+    },
+    {
+      "actual": 70,
+      "predicted": 69.405,
+      "residual": 0.595
+    },
+    {
+      "actual": 64,
+      "predicted": 63.373,
+      "residual": 0.627
+    },
+    {
+      "actual": 73,
+      "predicted": 75.025,
+      "residual": -2.025
+    },
+    {
+      "actual": 64,
+      "predicted": 65.086,
+      "residual": -1.086
+    },
+    {
+      "actual": 68,
+      "predicted": 68.716,
+      "residual": -0.716
+    },
+    {
+      "actual": 64,
+      "predicted": 63.758,
+      "residual": 0.242
+    },
+    {
+      "actual": 64,
+      "predicted": 64.345,
+      "residual": -0.345
+    },
+    {
+      "actual": 64,
+      "predicted": 65.183,
+      "residual": -1.183
+    },
+    {
+      "actual": 65,
+      "predicted": 64.828,
+      "residual": 0.172
+    },
+    {
+      "actual": 67,
+      "predicted": 67.64,
+      "residual": -0.64
+    },
+    {
+      "actual": 70,
+      "predicted": 69.811,
+      "residual": 0.189
+    },
+    {
+      "actual": 67,
+      "predicted": 68.157,
+      "residual": -1.157
+    },
+    {
+      "actual": 63,
+      "predicted": 63.563,
+      "residual": -0.563
+    },
+    {
+      "actual": 69,
+      "predicted": 69.544,
+      "residual": -0.544
+    },
+    {
+      "actual": 65,
+      "predicted": 66.262,
+      "residual": -1.262
+    },
+    {
+      "actual": 67,
+      "predicted": 68.485,
+      "residual": -1.485
+    },
+    {
+      "actual": 73,
+      "predicted": 71.248,
+      "residual": 1.752
+    },
+    {
+      "actual": 65,
+      "predicted": 66.938,
+      "residual": -1.938
+    },
+    {
+      "actual": 70,
+      "predicted": 68.381,
+      "residual": 1.619
+    },
+    {
+      "actual": 68,
+      "predicted": 66.733,
+      "residual": 1.267
+    },
+    {
+      "actual": 68,
+      "predicted": 66.797,
+      "residual": 1.203
+    },
+    {
+      "actual": 64,
+      "predicted": 63.674,
+      "residual": 0.326
+    },
+    {
+      "actual": 62,
+      "predicted": 64.45,
+      "residual": -2.45
+    },
+    {
+      "actual": 72,
+      "predicted": 72.57,
+      "residual": -0.57
+    },
+    {
+      "actual": 70,
+      "predicted": 71.53,
+      "residual": -1.53
+    },
+    {
+      "actual": 65,
+      "predicted": 65.725,
+      "residual": -0.725
+    },
+    {
+      "actual": 72,
+      "predicted": 71.455,
+      "residual": 0.545
+    },
+    {
+      "actual": 71,
+      "predicted": 70.674,
+      "residual": 0.326
+    },
+    {
+      "actual": 73,
+      "predicted": 72.985,
+      "residual": 0.015
+    },
+    {
+      "actual": 70,
+      "predicted": 69.453,
+      "residual": 0.547
+    },
+    {
+      "actual": 64,
+      "predicted": 63.202,
+      "residual": 0.798
+    },
+    {
+      "actual": 70,
+      "predicted": 70.487,
+      "residual": -0.487
+    },
+    {
+      "actual": 59,
+      "predicted": 59.662,
+      "residual": -0.662
+    },
+    {
+      "actual": 69,
+      "predicted": 69.154,
+      "residual": -0.154
+    },
+    {
+      "actual": 67,
+      "predicted": 67.101,
+      "residual": -0.101
+    },
+    {
+      "actual": 62,
+      "predicted": 62.941,
+      "residual": -0.941
+    },
+    {
+      "actual": 67,
+      "predicted": 66.512,
+      "residual": 0.488
+    },
+    {
+      "actual": 64,
+      "predicted": 64.825,
+      "residual": -0.825
+    },
+    {
+      "actual": 66,
+      "predicted": 66.27,
+      "residual": -0.27
+    },
+    {
+      "actual": 62,
+      "predicted": 64.812,
+      "residual": -2.812
+    },
+    {
+      "actual": 70,
+      "predicted": 70.187,
+      "residual": -0.187
+    },
+    {
+      "actual": 73,
+      "predicted": 70.941,
+      "residual": 2.059
+    },
+    {
+      "actual": 64,
+      "predicted": 61.971,
+      "residual": 2.029
+    },
+    {
+      "actual": 71,
+      "predicted": 71.925,
+      "residual": -0.925
+    },
+    {
+      "actual": 62,
+      "predicted": 62.692,
+      "residual": -0.692
+    },
+    {
+      "actual": 70,
+      "predicted": 71.638,
+      "residual": -1.638
+    },
+    {
+      "actual": 64,
+      "predicted": 64.814,
+      "residual": -0.814
+    },
+    {
+      "actual": 75,
+      "predicted": 72.851,
+      "residual": 2.149
+    },
+    {
+      "actual": 74,
+      "predicted": 74.249,
+      "residual": -0.249
+    },
+    {
+      "actual": 62,
+      "predicted": 63.24,
+      "residual": -1.24
+    },
+    {
+      "actual": 69,
+      "predicted": 69.186,
+      "residual": -0.186
+    },
+    {
+      "actual": 66,
+      "predicted": 65.623,
+      "residual": 0.377
+    },
+    {
+      "actual": 64,
+      "predicted": 66.408,
+      "residual": -2.408
+    },
+    {
+      "actual": 70,
+      "predicted": 69.501,
+      "residual": 0.499
+    },
+    {
+      "actual": 75,
+      "predicted": 73.206,
+      "residual": 1.794
+    },
+    {
+      "actual": 63,
+      "predicted": 62.526,
+      "residual": 0.474
+    },
+    {
+      "actual": 66,
+      "predicted": 65.717,
+      "residual": 0.283
+    },
+    {
+      "actual": 72,
+      "predicted": 70.979,
+      "residual": 1.021
+    },
+    {
+      "actual": 66,
+      "predicted": 65.036,
+      "residual": 0.964
+    },
+    {
+      "actual": 64,
+      "predicted": 66.922,
+      "residual": -2.922
+    },
+    {
+      "actual": 72,
+      "predicted": 70.445,
+      "residual": 1.555
+    },
+    {
+      "actual": 68,
+      "predicted": 68.186,
+      "residual": -0.186
+    },
+    {
+      "actual": 72,
+      "predicted": 70.491,
+      "residual": 1.509
+    },
+    {
+      "actual": 70,
+      "predicted": 67.952,
+      "residual": 2.048
+    },
+    {
+      "actual": 62,
+      "predicted": 61.673,
+      "residual": 0.327
+    },
+    {
+      "actual": 71,
+      "predicted": 71.205,
+      "residual": -0.205
+    },
+    {
+      "actual": 65,
+      "predicted": 65.25,
+      "residual": -0.25
+    },
+    {
+      "actual": 66,
+      "predicted": 66.817,
+      "residual": -0.817
+    },
+    {
+      "actual": 68,
+      "predicted": 67.359,
+      "residual": 0.641
+    },
+    {
+      "actual": 64,
+      "predicted": 64.334,
+      "residual": -0.334
+    },
+    {
+      "actual": 66,
+      "predicted": 65.765,
+      "residual": 0.235
+    },
+    {
+      "actual": 66,
+      "predicted": 67.282,
+      "residual": -1.282
+    },
+    {
+      "actual": 69,
+      "predicted": 66.787,
+      "residual": 2.213
+    },
+    {
+      "actual": 67,
+      "predicted": 66.014,
+      "residual": 0.986
+    },
+    {
+      "actual": 75,
+      "predicted": 75.125,
+      "residual": -0.125
+    },
+    {
+      "actual": 64,
+      "predicted": 64.383,
+      "residual": -0.383
+    },
+    {
+      "actual": 63,
+      "predicted": 66.259,
+      "residual": -3.259
+    },
+    {
+      "actual": 67,
+      "predicted": 69.448,
+      "residual": -2.448
+    },
+    {
+      "actual": 64,
+      "predicted": 63.499,
+      "residual": 0.501
+    },
+    {
+      "actual": 71,
+      "predicted": 71.769,
+      "residual": -0.769
+    },
+    {
+      "actual": 72,
+      "predicted": 69.575,
+      "residual": 2.425
+    },
+    {
+      "actual": 68,
+      "predicted": 68.561,
+      "residual": -0.561
+    },
+    {
+      "actual": 66,
+      "predicted": 63.739,
+      "residual": 2.261
+    },
+    {
+      "actual": 75,
+      "predicted": 74.155,
+      "residual": 0.845
+    },
+    {
+      "actual": 67,
+      "predicted": 66.507,
+      "residual": 0.493
+    },
+    {
+      "actual": 60,
+      "predicted": 62.142,
+      "residual": -2.142
+    },
+    {
+      "actual": 67,
+      "predicted": 64.973,
+      "residual": 2.027
+    },
+    {
+      "actual": 68,
+      "predicted": 68.233,
+      "residual": -0.233
+    },
+    {
+      "actual": 58,
+      "predicted": 61.072,
+      "residual": -3.072
+    },
+    {
+      "actual": 70,
+      "predicted": 71.11,
+      "residual": -1.11
+    },
+    {
+      "actual": 64,
+      "predicted": 64.291,
+      "residual": -0.291
+    },
+    {
+      "actual": 64,
+      "predicted": 64.383,
+      "residual": -0.383
+    },
+    {
+      "actual": 65,
+      "predicted": 63.456,
+      "residual": 1.544
+    },
+    {
+      "actual": 71,
+      "predicted": 71.497,
+      "residual": -0.497
+    },
+    {
+      "actual": 62,
+      "predicted": 63.08,
+      "residual": -1.08
+    },
+    {
+      "actual": 68,
+      "predicted": 69.006,
+      "residual": -1.006
+    },
+    {
+      "actual": 63,
+      "predicted": 62.737,
+      "residual": 0.263
+    },
+    {
+      "actual": 67,
+      "predicted": 68.07,
+      "residual": -1.07
+    },
+    {
+      "actual": 66,
+      "predicted": 66.916,
+      "residual": -0.916
+    },
+    {
+      "actual": 66,
+      "predicted": 65.496,
+      "residual": 0.504
+    },
+    {
+      "actual": 64,
+      "predicted": 65.232,
+      "residual": -1.232
+    },
+    {
+      "actual": 61,
+      "predicted": 61.518,
+      "residual": -0.518
+    },
+    {
+      "actual": 66,
+      "predicted": 65.77,
+      "residual": 0.23
+    },
+    {
+      "actual": 70,
+      "predicted": 70.414,
+      "residual": -0.414
+    },
+    {
+      "actual": 64,
+      "predicted": 64.283,
+      "residual": -0.283
+    },
+    {
+      "actual": 67,
+      "predicted": 67.892,
+      "residual": -0.892
+    },
+    {
+      "actual": 65,
+      "predicted": 65.112,
+      "residual": -0.112
+    },
+    {
+      "actual": 66,
+      "predicted": 67.444,
+      "residual": -1.444
+    },
+    {
+      "actual": 65,
+      "predicted": 62.193,
+      "residual": 2.807
+    },
+    {
+      "actual": 66,
+      "predicted": 68.227,
+      "residual": -2.227
+    },
+    {
+      "actual": 69,
+      "predicted": 68.292,
+      "residual": 0.708
+    },
+    {
+      "actual": 64,
+      "predicted": 65.233,
+      "residual": -1.233
+    },
+    {
+      "actual": 66,
+      "predicted": 65.256,
+      "residual": 0.744
+    },
+    {
+      "actual": 64,
+      "predicted": 63.91,
+      "residual": 0.09
+    },
+    {
+      "actual": 71,
+      "predicted": 71.915,
+      "residual": -0.915
+    },
+    {
+      "actual": 69,
+      "predicted": 70.603,
+      "residual": -1.603
+    },
+    {
+      "actual": 74,
+      "predicted": 72.811,
+      "residual": 1.189
+    },
+    {
+      "actual": 64,
+      "predicted": 64.707,
+      "residual": -0.707
+    },
+    {
+      "actual": 67,
+      "predicted": 67.842,
+      "residual": -0.842
+    },
+    {
+      "actual": 63,
+      "predicted": 64.024,
+      "residual": -1.024
+    },
+    {
+      "actual": 61,
+      "predicted": 60.054,
+      "residual": 0.946
+    },
+    {
+      "actual": 67,
+      "predicted": 66.153,
+      "residual": 0.847
+    },
+    {
+      "actual": 67,
+      "predicted": 68.768,
+      "residual": -1.768
+    },
+    {
+      "actual": 64,
+      "predicted": 64.607,
+      "residual": -0.607
+    },
+    {
+      "actual": 64,
+      "predicted": 64.319,
+      "residual": -0.319
+    },
+    {
+      "actual": 65,
+      "predicted": 64.632,
+      "residual": 0.368
+    },
+    {
+      "actual": 66,
+      "predicted": 68.636,
+      "residual": -2.636
+    },
+    {
+      "actual": 67,
+      "predicted": 69.576,
+      "residual": -2.576
+    },
+    {
+      "actual": 61,
+      "predicted": 65.105,
+      "residual": -4.105
+    },
+    {
+      "actual": 69,
+      "predicted": 66.743,
+      "residual": 2.257
+    },
+    {
+      "actual": 68,
+      "predicted": 67.035,
+      "residual": 0.965
+    },
+    {
+      "actual": 68,
+      "predicted": 66.086,
+      "residual": 1.914
+    },
+    {
+      "actual": 68,
+      "predicted": 68.118,
+      "residual": -0.118
+    },
+    {
+      "actual": 64,
+      "predicted": 65.315,
+      "residual": -1.315
+    },
+    {
+      "actual": 71,
+      "predicted": 71.298,
+      "residual": -0.298
+    },
+    {
+      "actual": 69,
+      "predicted": 68.581,
+      "residual": 0.419
+    },
+    {
+      "actual": 60,
+      "predicted": 64.276,
+      "residual": -4.276
+    },
+    {
+      "actual": 66,
+      "predicted": 67.009,
+      "residual": -1.009
+    },
+    {
+      "actual": 69,
+      "predicted": 68.662,
+      "residual": 0.338
+    },
+    {
+      "actual": 70,
+      "predicted": 72.279,
+      "residual": -2.279
+    },
+    {
+      "actual": 69,
+      "predicted": 68.67,
+      "residual": 0.33
+    },
+    {
+      "actual": 69,
+      "predicted": 68.014,
+      "residual": 0.986
+    },
+    {
+      "actual": 62,
+      "predicted": 62.157,
+      "residual": -0.157
+    },
+    {
+      "actual": 68,
+      "predicted": 67.416,
+      "residual": 0.584
+    },
+    {
+      "actual": 69,
+      "predicted": 71.72,
+      "residual": -2.72
+    },
+    {
+      "actual": 64,
+      "predicted": 63.606,
+      "residual": 0.394
+    },
+    {
+      "actual": 67,
+      "predicted": 67.697,
+      "residual": -0.697
+    },
+    {
+      "actual": 68,
+      "predicted": 68.853,
+      "residual": -0.853
+    },
+    {
+      "actual": 63,
+      "predicted": 66.968,
+      "residual": -3.968
+    },
+    {
+      "actual": 70,
+      "predicted": 70.952,
+      "residual": -0.952
+    },
+    {
+      "actual": 72,
+      "predicted": 72.778,
+      "residual": -0.778
+    },
+    {
+      "actual": 74,
+      "predicted": 72.749,
+      "residual": 1.251
+    },
+    {
+      "actual": 68,
+      "predicted": 66.009,
+      "residual": 1.991
+    },
+    {
+      "actual": 67,
+      "predicted": 67.809,
+      "residual": -0.809
+    },
+    {
+      "actual": 69,
+      "predicted": 68.969,
+      "residual": 0.031
+    },
+    {
+      "actual": 68,
+      "predicted": 68.728,
+      "residual": -0.728
+    },
+    {
+      "actual": 67,
+      "predicted": 67.921,
+      "residual": -0.921
+    },
+    {
+      "actual": 65,
+      "predicted": 64.833,
+      "residual": 0.167
+    },
+    {
+      "actual": 62,
+      "predicted": 63.628,
+      "residual": -1.628
+    },
+    {
+      "actual": 61,
+      "predicted": 62.294,
+      "residual": -1.294
+    },
+    {
+      "actual": 72,
+      "predicted": 69.007,
+      "residual": 2.993
+    },
+    {
+      "actual": 69,
+      "predicted": 70.95,
+      "residual": -1.95
+    },
+    {
+      "actual": 59,
+      "predicted": 59.631,
+      "residual": -0.631
+    },
+    {
+      "actual": 69,
+      "predicted": 68.78,
+      "residual": 0.22
+    },
+    {
+      "actual": 60,
+      "predicted": 58.909,
+      "residual": 1.091
+    },
+    {
+      "actual": 62,
+      "predicted": 63.517,
+      "residual": -1.517
+    },
+    {
+      "actual": 66,
+      "predicted": 66.259,
+      "residual": -0.259
+    },
+    {
+      "actual": 64,
+      "predicted": 64.628,
+      "residual": -0.628
+    },
+    {
+      "actual": 67,
+      "predicted": 66.919,
+      "residual": 0.081
+    },
+    {
+      "actual": 66,
+      "predicted": 67.313,
+      "residual": -1.313
+    },
+    {
+      "actual": 69,
+      "predicted": 70.5,
+      "residual": -1.5
+    },
+    {
+      "actual": 65,
+      "predicted": 63.623,
+      "residual": 1.377
+    },
+    {
+      "actual": 66,
+      "predicted": 67.091,
+      "residual": -1.091
+    },
+    {
+      "actual": 61,
+      "predicted": 61.85,
+      "residual": -0.85
+    },
+    {
+      "actual": 68,
+      "predicted": 68.839,
+      "residual": -0.839
+    },
+    {
+      "actual": 62,
+      "predicted": 62.905,
+      "residual": -0.905
+    },
+    {
+      "actual": 65,
+      "predicted": 66.123,
+      "residual": -1.123
+    },
+    {
+      "actual": 64,
+      "predicted": 65.38,
+      "residual": -1.38
+    },
+    {
+      "actual": 68,
+      "predicted": 68.52,
+      "residual": -0.52
+    },
+    {
+      "actual": 66,
+      "predicted": 67.324,
+      "residual": -1.324
+    },
+    {
+      "actual": 71,
+      "predicted": 72.582,
+      "residual": -1.582
+    },
+    {
+      "actual": 69,
+      "predicted": 68.694,
+      "residual": 0.306
+    },
+    {
+      "actual": 70,
+      "predicted": 69.465,
+      "residual": 0.535
+    },
+    {
+      "actual": 60,
+      "predicted": 62.242,
+      "residual": -2.242
+    },
+    {
+      "actual": 66,
+      "predicted": 66.549,
+      "residual": -0.549
+    },
+    {
+      "actual": 67,
+      "predicted": 65.489,
+      "residual": 1.511
+    },
+    {
+      "actual": 60,
+      "predicted": 60.818,
+      "residual": -0.818
+    },
+    {
+      "actual": 67,
+      "predicted": 66.396,
+      "residual": 0.604
+    },
+    {
+      "actual": 66,
+      "predicted": 66.394,
+      "residual": -0.394
+    },
+    {
+      "actual": 64,
+      "predicted": 65.823,
+      "residual": -1.823
+    },
+    {
+      "actual": 63,
+      "predicted": 63.231,
+      "residual": -0.231
+    },
+    {
+      "actual": 69,
+      "predicted": 67.986,
+      "residual": 1.014
+    },
+    {
+      "actual": 67,
+      "predicted": 68.515,
+      "residual": -1.515
+    },
+    {
+      "actual": 70,
+      "predicted": 70.707,
+      "residual": -0.707
+    },
+    {
+      "actual": 72,
+      "predicted": 72.548,
+      "residual": -0.548
+    },
+    {
+      "actual": 62,
+      "predicted": 62.521,
+      "residual": -0.521
+    },
+    {
+      "actual": 72,
+      "predicted": 71.215,
+      "residual": 0.785
+    },
+    {
+      "actual": 63,
+      "predicted": 63.884,
+      "residual": -0.884
+    },
+    {
+      "actual": 71,
+      "predicted": 69.34,
+      "residual": 1.66
+    },
+    {
+      "actual": 66,
+      "predicted": 66.029,
+      "residual": -0.029
+    },
+    {
+      "actual": 65,
+      "predicted": 65.931,
+      "residual": -0.931
+    },
+    {
+      "actual": 65,
+      "predicted": 66.657,
+      "residual": -1.657
+    },
+    {
+      "actual": 68,
+      "predicted": 68.966,
+      "residual": -0.966
+    },
+    {
+      "actual": 62,
+      "predicted": 64.009,
+      "residual": -2.009
+    },
+    {
+      "actual": 64,
+      "predicted": 63.338,
+      "residual": 0.662
+    },
+    {
+      "actual": 63,
+      "predicted": 62.287,
+      "residual": 0.713
+    },
+    {
+      "actual": 66,
+      "predicted": 69.036,
+      "residual": -3.036
+    },
+    {
+      "actual": 61,
+      "predicted": 63.559,
+      "residual": -2.559
+    },
+    {
+      "actual": 66,
+      "predicted": 68.444,
+      "residual": -2.444
+    },
+    {
+      "actual": 65,
+      "predicted": 65.773,
+      "residual": -0.773
+    },
+    {
+      "actual": 67,
+      "predicted": 69.233,
+      "residual": -2.233
+    },
+    {
+      "actual": 63,
+      "predicted": 65.957,
+      "residual": -2.957
+    },
+    {
+      "actual": 69,
+      "predicted": 69.424,
+      "residual": -0.424
+    },
+    {
+      "actual": 67,
+      "predicted": 68.634,
+      "residual": -1.634
+    },
+    {
+      "actual": 68,
+      "predicted": 69.281,
+      "residual": -1.281
+    },
+    {
+      "actual": 63,
+      "predicted": 66.928,
+      "residual": -3.928
+    },
+    {
+      "actual": 62,
+      "predicted": 63.937,
+      "residual": -1.937
+    },
+    {
+      "actual": 66,
+      "predicted": 66.307,
+      "residual": -0.307
+    },
+    {
+      "actual": 67,
+      "predicted": 66.694,
+      "residual": 0.306
+    },
+    {
+      "actual": 71,
+      "predicted": 71.191,
+      "residual": -0.191
+    },
+    {
+      "actual": 68,
+      "predicted": 66.641,
+      "residual": 1.359
+    },
+    {
+      "actual": 68,
+      "predicted": 66.104,
+      "residual": 1.896
+    },
+    {
+      "actual": 70,
+      "predicted": 68.95,
+      "residual": 1.05
+    },
+    {
+      "actual": 67,
+      "predicted": 67.594,
+      "residual": -0.594
+    },
+    {
+      "actual": 64,
+      "predicted": 64.642,
+      "residual": -0.642
+    },
+    {
+      "actual": 67,
+      "predicted": 66.636,
+      "residual": 0.364
+    },
+    {
+      "actual": 68,
+      "predicted": 67.411,
+      "residual": 0.589
+    },
+    {
+      "actual": 65,
+      "predicted": 65.548,
+      "residual": -0.548
+    },
+    {
+      "actual": 65,
+      "predicted": 63.831,
+      "residual": 1.169
+    },
+    {
+      "actual": 67,
+      "predicted": 66.168,
+      "residual": 0.832
+    },
+    {
+      "actual": 71,
+      "predicted": 71.594,
+      "residual": -0.594
+    },
+    {
+      "actual": 68,
+      "predicted": 66.583,
+      "residual": 1.417
+    },
+    {
+      "actual": 71,
+      "predicted": 69.125,
+      "residual": 1.875
+    },
+    {
+      "actual": 60,
+      "predicted": 62.355,
+      "residual": -2.355
+    },
+    {
+      "actual": 69,
+      "predicted": 67.424,
+      "residual": 1.576
+    },
+    {
+      "actual": 66,
+      "predicted": 68.185,
+      "residual": -2.185
+    },
+    {
+      "actual": 61,
+      "predicted": 62.332,
+      "residual": -1.332
+    },
+    {
+      "actual": 63,
+      "predicted": 63.407,
+      "residual": -0.407
+    },
+    {
+      "actual": 65,
+      "predicted": 62.553,
+      "residual": 2.447
+    },
+    {
+      "actual": 63,
+      "predicted": 64.635,
+      "residual": -1.635
+    },
+    {
+      "actual": 67,
+      "predicted": 68.599,
+      "residual": -1.599
+    },
+    {
+      "actual": 66,
+      "predicted": 67.833,
+      "residual": -1.833
+    },
+    {
+      "actual": 68,
+      "predicted": 69.76,
+      "residual": -1.76
+    },
+    {
+      "actual": 70,
+      "predicted": 71.077,
+      "residual": -1.077
+    },
+    {
+      "actual": 67,
+      "predicted": 69.013,
+      "residual": -2.013
+    },
+    {
+      "actual": 62,
+      "predicted": 60.731,
+      "residual": 1.269
+    },
+    {
+      "actual": 65,
+      "predicted": 67.393,
+      "residual": -2.393
+    },
+    {
+      "actual": 66,
+      "predicted": 66.055,
+      "residual": -0.055
+    },
+    {
+      "actual": 64,
+      "predicted": 64.089,
+      "residual": -0.089
+    },
+    {
+      "actual": 65,
+      "predicted": 66.637,
+      "residual": -1.637
+    },
+    {
+      "actual": 75,
+      "predicted": 73.542,
+      "residual": 1.458
+    },
+    {
+      "actual": 70,
+      "predicted": 68.575,
+      "residual": 1.425
+    },
+    {
+      "actual": 68,
+      "predicted": 66.82,
+      "residual": 1.18
+    },
+    {
+      "actual": 70,
+      "predicted": 69.189,
+      "residual": 0.811
+    },
+    {
+      "actual": 70,
+      "predicted": 71.76,
+      "residual": -1.76
+    },
+    {
+      "actual": 70,
+      "predicted": 69.702,
+      "residual": 0.298
+    },
+    {
+      "actual": 68,
+      "predicted": 67.672,
+      "residual": 0.328
+    },
+    {
+      "actual": 59,
+      "predicted": 58.533,
+      "residual": 0.467
+    },
+    {
+      "actual": 63,
+      "predicted": 63.14,
+      "residual": -0.14
+    },
+    {
+      "actual": 65,
+      "predicted": 66.803,
+      "residual": -1.803
+    },
+    {
+      "actual": 67,
+      "predicted": 67.676,
+      "residual": -0.676
+    },
+    {
+      "actual": 75,
+      "predicted": 76.982,
+      "residual": -1.982
+    },
+    {
+      "actual": 66,
+      "predicted": 65.705,
+      "residual": 0.295
+    },
+    {
+      "actual": 70,
+      "predicted": 71.202,
+      "residual": -1.202
+    },
+    {
+      "actual": 62,
+      "predicted": 62.501,
+      "residual": -0.501
+    },
+    {
+      "actual": 65,
+      "predicted": 63.911,
+      "residual": 1.089
+    },
+    {
+      "actual": 63,
+      "predicted": 61.703,
+      "residual": 1.297
+    },
+    {
+      "actual": 69,
+      "predicted": 68.309,
+      "residual": 0.691
+    },
+    {
+      "actual": 70,
+      "predicted": 67.772,
+      "residual": 2.228
+    },
+    {
+      "actual": 67,
+      "predicted": 68.027,
+      "residual": -1.027
+    },
+    {
+      "actual": 61,
+      "predicted": 61.577,
+      "residual": -0.577
+    },
+    {
+      "actual": 65,
+      "predicted": 66.097,
+      "residual": -1.097
+    },
+    {
+      "actual": 65,
+      "predicted": 65.496,
+      "residual": -0.496
+    },
+    {
+      "actual": 68,
+      "predicted": 68.476,
+      "residual": -0.476
+    },
+    {
+      "actual": 70,
+      "predicted": 69.526,
+      "residual": 0.474
+    },
+    {
+      "actual": 65,
+      "predicted": 65.863,
+      "residual": -0.863
+    },
+    {
+      "actual": 70,
+      "predicted": 70.137,
+      "residual": -0.137
+    },
+    {
+      "actual": 66,
+      "predicted": 66.952,
+      "residual": -0.952
+    },
+    {
+      "actual": 69,
+      "predicted": 67.239,
+      "residual": 1.761
+    },
+    {
+      "actual": 69,
+      "predicted": 68.441,
+      "residual": 0.559
+    },
+    {
+      "actual": 65,
+      "predicted": 65.126,
+      "residual": -0.126
+    },
+    {
+      "actual": 72,
+      "predicted": 72.865,
+      "residual": -0.865
+    },
+    {
+      "actual": 64,
+      "predicted": 63.696,
+      "residual": 0.304
+    },
+    {
+      "actual": 66,
+      "predicted": 67.652,
+      "residual": -1.652
+    },
+    {
+      "actual": 67,
+      "predicted": 67.927,
+      "residual": -0.927
+    },
+    {
+      "actual": 65,
+      "predicted": 65.074,
+      "residual": -0.074
+    },
+    {
+      "actual": 64,
+      "predicted": 65.125,
+      "residual": -1.125
+    },
+    {
+      "actual": 71,
+      "predicted": 70.966,
+      "residual": 0.034
+    },
+    {
+      "actual": 67,
+      "predicted": 67.246,
+      "residual": -0.246
+    },
+    {
+      "actual": 65,
+      "predicted": 66.966,
+      "residual": -1.966
+    },
+    {
+      "actual": 61,
+      "predicted": 60.99,
+      "residual": 0.01
+    },
+    {
+      "actual": 72,
+      "predicted": 69.805,
+      "residual": 2.195
+    },
+    {
+      "actual": 60,
+      "predicted": 62.276,
+      "residual": -2.276
+    },
+    {
+      "actual": 69,
+      "predicted": 66.313,
+      "residual": 2.687
+    },
+    {
+      "actual": 66,
+      "predicted": 68.032,
+      "residual": -2.032
+    },
+    {
+      "actual": 66,
+      "predicted": 65.82,
+      "residual": 0.18
+    },
+    {
+      "actual": 61,
+      "predicted": 61.794,
+      "residual": -0.794
+    },
+    {
+      "actual": 64,
+      "predicted": 66.383,
+      "residual": -2.383
+    },
+    {
+      "actual": 67,
+      "predicted": 67.659,
+      "residual": -0.659
+    },
+    {
+      "actual": 68,
+      "predicted": 65.97,
+      "residual": 2.03
+    },
+    {
+      "actual": 68,
+      "predicted": 66.559,
+      "residual": 1.441
+    },
+    {
+      "actual": 72,
+      "predicted": 72.611,
+      "residual": -0.611
+    },
+    {
+      "actual": 68,
+      "predicted": 70.116,
+      "residual": -2.116
+    },
+    {
+      "actual": 69,
+      "predicted": 67.242,
+      "residual": 1.758
+    },
+    {
+      "actual": 64,
+      "predicted": 65.794,
+      "residual": -1.794
+    },
+    {
+      "actual": 62,
+      "predicted": 63.527,
+      "residual": -1.527
+    },
+    {
+      "actual": 64,
+      "predicted": 65.503,
+      "residual": -1.503
+    },
+    {
+      "actual": 71,
+      "predicted": 69.68,
+      "residual": 1.32
+    },
+    {
+      "actual": 71,
+      "predicted": 67.796,
+      "residual": 3.204
+    },
+    {
+      "actual": 69,
+      "predicted": 68.336,
+      "residual": 0.664
+    },
+    {
+      "actual": 65,
+      "predicted": 65.787,
+      "residual": -0.787
+    },
+    {
+      "actual": 70,
+      "predicted": 68.289,
+      "residual": 1.711
+    },
+    {
+      "actual": 62,
+      "predicted": 62.795,
+      "residual": -0.795
+    },
+    {
+      "actual": 63,
+      "predicted": 64.198,
+      "residual": -1.198
+    },
+    {
+      "actual": 66,
+      "predicted": 64.941,
+      "residual": 1.059
+    },
+    {
+      "actual": 69,
+      "predicted": 70.788,
+      "residual": -1.788
+    },
+    {
+      "actual": 75,
+      "predicted": 73.8,
+      "residual": 1.2
+    },
+    {
+      "actual": 71,
+      "predicted": 71.614,
+      "residual": -0.614
+    },
+    {
+      "actual": 66,
+      "predicted": 66.52,
+      "residual": -0.52
+    },
+    {
+      "actual": 70,
+      "predicted": 67.025,
+      "residual": 2.975
+    },
+    {
+      "actual": 64,
+      "predicted": 65.36,
+      "residual": -1.36
+    },
+    {
+      "actual": 67,
+      "predicted": 66.573,
+      "residual": 0.427
+    },
+    {
+      "actual": 69,
+      "predicted": 68.059,
+      "residual": 0.941
+    },
+    {
+      "actual": 71,
+      "predicted": 69.644,
+      "residual": 1.356
+    },
+    {
+      "actual": 63,
+      "predicted": 64.5,
+      "residual": -1.5
+    },
+    {
+      "actual": 64,
+      "predicted": 63.886,
+      "residual": 0.114
+    },
+    {
+      "actual": 66,
+      "predicted": 67.903,
+      "residual": -1.903
+    },
+    {
+      "actual": 70,
+      "predicted": 70.44,
+      "residual": -0.44
+    },
+    {
+      "actual": 71,
+      "predicted": 68.578,
+      "residual": 2.422
+    },
+    {
+      "actual": 70,
+      "predicted": 70.361,
+      "residual": -0.361
+    },
+    {
+      "actual": 68,
+      "predicted": 66.773,
+      "residual": 1.227
+    },
+    {
+      "actual": 65,
+      "predicted": 65.384,
+      "residual": -0.384
+    },
+    {
+      "actual": 70,
+      "predicted": 69.58,
+      "residual": 0.42
+    },
+    {
+      "actual": 68,
+      "predicted": 67.634,
+      "residual": 0.366
+    },
+    {
+      "actual": 68,
+      "predicted": 69.387,
+      "residual": -1.387
+    },
+    {
+      "actual": 67,
+      "predicted": 68.724,
+      "residual": -1.724
+    },
+    {
+      "actual": 65,
+      "predicted": 66.144,
+      "residual": -1.144
+    },
+    {
+      "actual": 65,
+      "predicted": 64.644,
+      "residual": 0.356
+    },
+    {
+      "actual": 68,
+      "predicted": 66.291,
+      "residual": 1.709
+    },
+    {
+      "actual": 63,
+      "predicted": 62.736,
+      "residual": 0.264
+    },
+    {
+      "actual": 72,
+      "predicted": 70.442,
+      "residual": 1.558
+    },
+    {
+      "actual": 70,
+      "predicted": 70.332,
+      "residual": -0.332
+    },
+    {
+      "actual": 63,
+      "predicted": 65.953,
+      "residual": -2.953
+    },
+    {
+      "actual": 65,
+      "predicted": 65.573,
+      "residual": -0.573
+    },
+    {
+      "actual": 65,
+      "predicted": 66.938,
+      "residual": -1.938
+    },
+    {
+      "actual": 58,
+      "predicted": 60.517,
+      "residual": -2.517
+    },
+    {
+      "actual": 67,
+      "predicted": 62.827,
+      "residual": 4.173
+    },
+    {
+      "actual": 74,
+      "predicted": 74.148,
+      "residual": -0.148
+    },
+    {
+      "actual": 72,
+      "predicted": 72.433,
+      "residual": -0.433
+    },
+    {
+      "actual": 67,
+      "predicted": 71.228,
+      "residual": -4.228
+    },
+    {
+      "actual": 61,
+      "predicted": 63.301,
+      "residual": -2.301
+    },
+    {
+      "actual": 66,
+      "predicted": 66.798,
+      "residual": -0.798
+    },
+    {
+      "actual": 60,
+      "predicted": 58.92,
+      "residual": 1.08
+    },
+    {
+      "actual": 66,
+      "predicted": 68.355,
+      "residual": -2.355
+    },
+    {
+      "actual": 65,
+      "predicted": 66.589,
+      "residual": -1.589
+    },
+    {
+      "actual": 65,
+      "predicted": 66.914,
+      "residual": -1.914
+    },
+    {
+      "actual": 64,
+      "predicted": 63.658,
+      "residual": 0.342
+    },
+    {
+      "actual": 61,
+      "predicted": 61.873,
+      "residual": -0.873
+    },
+    {
+      "actual": 66,
+      "predicted": 68.541,
+      "residual": -2.541
+    },
+    {
+      "actual": 72,
+      "predicted": 70.599,
+      "residual": 1.401
+    },
+    {
+      "actual": 69,
+      "predicted": 68.755,
+      "residual": 0.245
+    },
+    {
+      "actual": 63,
+      "predicted": 64.653,
+      "residual": -1.653
+    },
+    {
+      "actual": 64,
+      "predicted": 65.468,
+      "residual": -1.468
+    },
+    {
+      "actual": 66,
+      "predicted": 65.607,
+      "residual": 0.393
+    },
+    {
+      "actual": 66,
+      "predicted": 64.86,
+      "residual": 1.14
+    },
+    {
+      "actual": 68,
+      "predicted": 66.258,
+      "residual": 1.742
+    },
+    {
+      "actual": 66,
+      "predicted": 67.398,
+      "residual": -1.398
+    },
+    {
+      "actual": 65,
+      "predicted": 65.996,
+      "residual": -0.996
+    },
+    {
+      "actual": 61,
+      "predicted": 61.529,
+      "residual": -0.529
+    },
+    {
+      "actual": 63,
+      "predicted": 64.49,
+      "residual": -1.49
+    },
+    {
+      "actual": 70,
+      "predicted": 71.786,
+      "residual": -1.786
+    },
+    {
+      "actual": 74,
+      "predicted": 72.203,
+      "residual": 1.797
+    },
+    {
+      "actual": 69,
+      "predicted": 67.616,
+      "residual": 1.384
+    },
+    {
+      "actual": 68,
+      "predicted": 69.401,
+      "residual": -1.401
+    },
+    {
+      "actual": 65,
+      "predicted": 67.521,
+      "residual": -2.521
+    },
+    {
+      "actual": 60,
+      "predicted": 61.222,
+      "residual": -1.222
+    },
+    {
+      "actual": 60,
+      "predicted": 60.76,
+      "residual": -0.76
+    },
+    {
+      "actual": 65,
+      "predicted": 66.326,
+      "residual": -1.326
+    },
+    {
+      "actual": 66,
+      "predicted": 66.088,
+      "residual": -0.088
+    },
+    {
+      "actual": 70,
+      "predicted": 70.393,
+      "residual": -0.393
+    },
+    {
+      "actual": 72,
+      "predicted": 73.564,
+      "residual": -1.564
+    },
+    {
+      "actual": 65,
+      "predicted": 66.963,
+      "residual": -1.963
+    },
+    {
+      "actual": 65,
+      "predicted": 69.067,
+      "residual": -4.067
+    },
+    {
+      "actual": 67,
+      "predicted": 69.316,
+      "residual": -2.316
+    },
+    {
+      "actual": 67,
+      "predicted": 68.411,
+      "residual": -1.411
+    },
+    {
+      "actual": 66,
+      "predicted": 64.213,
+      "residual": 1.787
+    },
+    {
+      "actual": 74,
+      "predicted": 73.25,
+      "residual": 0.75
+    },
+    {
+      "actual": 67,
+      "predicted": 69.348,
+      "residual": -2.348
+    },
+    {
+      "actual": 68,
+      "predicted": 68.644,
+      "residual": -0.644
+    },
+    {
+      "actual": 64,
+      "predicted": 65.033,
+      "residual": -1.033
+    },
+    {
+      "actual": 67,
+      "predicted": 66.41,
+      "residual": 0.59
+    },
+    {
+      "actual": 64,
+      "predicted": 65.083,
+      "residual": -1.083
+    },
+    {
+      "actual": 69,
+      "predicted": 68.817,
+      "residual": 0.183
+    },
+    {
+      "actual": 71,
+      "predicted": 70.766,
+      "residual": 0.234
+    },
+    {
+      "actual": 71,
+      "predicted": 69.452,
+      "residual": 1.548
+    },
+    {
+      "actual": 66,
+      "predicted": 68.849,
+      "residual": -2.849
+    },
+    {
+      "actual": 69,
+      "predicted": 69.247,
+      "residual": -0.247
+    },
+    {
+      "actual": 64,
+      "predicted": 65.148,
+      "residual": -1.148
+    },
+    {
+      "actual": 67,
+      "predicted": 68.774,
+      "residual": -1.774
+    },
+    {
+      "actual": 64,
+      "predicted": 64.85,
+      "residual": -0.85
+    },
+    {
+      "actual": 61,
+      "predicted": 60.207,
+      "residual": 0.793
+    },
+    {
+      "actual": 68,
+      "predicted": 68.744,
+      "residual": -0.744
+    },
+    {
+      "actual": 73,
+      "predicted": 71.511,
+      "residual": 1.489
+    },
+    {
+      "actual": 69,
+      "predicted": 71.619,
+      "residual": -2.619
+    },
+    {
+      "actual": 65,
+      "predicted": 65.37,
+      "residual": -0.37
+    },
+    {
+      "actual": 69,
+      "predicted": 69.463,
+      "residual": -0.463
+    },
+    {
+      "actual": 70,
+      "predicted": 69.796,
+      "residual": 0.204
+    },
+    {
+      "actual": 70,
+      "predicted": 69.916,
+      "residual": 0.084
+    },
+    {
+      "actual": 71,
+      "predicted": 70.283,
+      "residual": 0.717
+    },
+    {
+      "actual": 68,
+      "predicted": 66.617,
+      "residual": 1.383
+    },
+    {
+      "actual": 69,
+      "predicted": 66.034,
+      "residual": 2.966
+    },
+    {
+      "actual": 70,
+      "predicted": 70.423,
+      "residual": -0.423
+    },
+    {
+      "actual": 64,
+      "predicted": 65.094,
+      "residual": -1.094
+    },
+    {
+      "actual": 61,
+      "predicted": 60.758,
+      "residual": 0.242
+    },
+    {
+      "actual": 66,
+      "predicted": 69.096,
+      "residual": -3.096
+    },
+    {
+      "actual": 67,
+      "predicted": 68.274,
+      "residual": -1.274
+    },
+    {
+      "actual": 66,
+      "predicted": 64.04,
+      "residual": 1.96
+    },
+    {
+      "actual": 66,
+      "predicted": 68.134,
+      "residual": -2.134
+    },
+    {
+      "actual": 73,
+      "predicted": 73.149,
+      "residual": -0.149
+    },
+    {
+      "actual": 69,
+      "predicted": 67.665,
+      "residual": 1.335
+    },
+    {
+      "actual": 61,
+      "predicted": 63.035,
+      "residual": -2.035
+    },
+    {
+      "actual": 69,
+      "predicted": 68.014,
+      "residual": 0.986
+    },
+    {
+      "actual": 68,
+      "predicted": 67.964,
+      "residual": 0.036
+    },
+    {
+      "actual": 65,
+      "predicted": 64.644,
+      "residual": 0.356
+    },
+    {
+      "actual": 70,
+      "predicted": 67.789,
+      "residual": 2.211
+    },
+    {
+      "actual": 72,
+      "predicted": 69.798,
+      "residual": 2.202
+    },
+    {
+      "actual": 67,
+      "predicted": 68.771,
+      "residual": -1.771
+    },
+    {
+      "actual": 73,
+      "predicted": 70.478,
+      "residual": 2.522
+    },
+    {
+      "actual": 67,
+      "predicted": 66.465,
+      "residual": 0.535
+    },
+    {
+      "actual": 67,
+      "predicted": 68.742,
+      "residual": -1.742
+    },
+    {
+      "actual": 67,
+      "predicted": 70.104,
+      "residual": -3.104
+    },
+    {
+      "actual": 61,
+      "predicted": 63.386,
+      "residual": -2.386
+    },
+    {
+      "actual": 65,
+      "predicted": 66.103,
+      "residual": -1.103
+    },
+    {
+      "actual": 67,
+      "predicted": 66.116,
+      "residual": 0.884
+    },
+    {
+      "actual": 70,
+      "predicted": 67.859,
+      "residual": 2.141
+    },
+    {
+      "actual": 68,
+      "predicted": 68.749,
+      "residual": -0.749
+    },
+    {
+      "actual": 67,
+      "predicted": 66.09,
+      "residual": 0.91
+    },
+    {
+      "actual": 82,
+      "predicted": 60.383,
+      "residual": 21.617
+    },
+    {
+      "actual": 68,
+      "predicted": 69.078,
+      "residual": -1.078
+    },
+    {
+      "actual": 75,
+      "predicted": 74.564,
+      "residual": 0.436
+    },
+    {
+      "actual": 68,
+      "predicted": 68.249,
+      "residual": -0.249
+    },
+    {
+      "actual": 68,
+      "predicted": 65.637,
+      "residual": 2.363
+    },
+    {
+      "actual": 66,
+      "predicted": 68.452,
+      "residual": -2.452
+    },
+    {
+      "actual": 74,
+      "predicted": 73.51,
+      "residual": 0.49
+    },
+    {
+      "actual": 66,
+      "predicted": 66.695,
+      "residual": -0.695
+    },
+    {
+      "actual": 69,
+      "predicted": 66.374,
+      "residual": 2.626
+    },
+    {
+      "actual": 68,
+      "predicted": 68.839,
+      "residual": -0.839
+    },
+    {
+      "actual": 66,
+      "predicted": 63.828,
+      "residual": 2.172
+    },
+    {
+      "actual": 65,
+      "predicted": 64.646,
+      "residual": 0.354
+    },
+    {
+      "actual": 72,
+      "predicted": 71.239,
+      "residual": 0.761
+    },
+    {
+      "actual": 65,
+      "predicted": 67.278,
+      "residual": -2.278
+    },
+    {
+      "actual": 66,
+      "predicted": 64.097,
+      "residual": 1.903
+    },
+    {
+      "actual": 68,
+      "predicted": 71.6,
+      "residual": -3.6
+    },
+    {
+      "actual": 69,
+      "predicted": 71.24,
+      "residual": -2.24
+    },
+    {
+      "actual": 62,
+      "predicted": 63.215,
+      "residual": -1.215
+    },
+    {
+      "actual": 71,
+      "predicted": 70.04,
+      "residual": 0.96
+    },
+    {
+      "actual": 64,
+      "predicted": 65.434,
+      "residual": -1.434
+    },
+    {
+      "actual": 70,
+      "predicted": 67.999,
+      "residual": 2.001
+    },
+    {
+      "actual": 65,
+      "predicted": 65.092,
+      "residual": -0.092
+    },
+    {
+      "actual": 70,
+      "predicted": 69.552,
+      "residual": 0.448
+    },
+    {
+      "actual": 68,
+      "predicted": 68.877,
+      "residual": -0.877
+    },
+    {
+      "actual": 65,
+      "predicted": 65.492,
+      "residual": -0.492
+    },
+    {
+      "actual": 68,
+      "predicted": 68.626,
+      "residual": -0.626
+    },
+    {
+      "actual": 71,
+      "predicted": 67.247,
+      "residual": 3.753
+    },
+    {
+      "actual": 67,
+      "predicted": 67.708,
+      "residual": -0.708
+    },
+    {
+      "actual": 63,
+      "predicted": 64.685,
+      "residual": -1.685
+    },
+    {
+      "actual": 68,
+      "predicted": 68.622,
+      "residual": -0.622
+    },
+    {
+      "actual": 70,
+      "predicted": 69.347,
+      "residual": 0.653
+    },
+    {
+      "actual": 66,
+      "predicted": 66.274,
+      "residual": -0.274
+    },
+    {
+      "actual": 61,
+      "predicted": 60.288,
+      "residual": 0.712
+    },
+    {
+      "actual": 66,
+      "predicted": 67.85,
+      "residual": -1.85
+    },
+    {
+      "actual": 68,
+      "predicted": 69.744,
+      "residual": -1.744
+    },
+    {
+      "actual": 69,
+      "predicted": 69.686,
+      "residual": -0.686
+    },
+    {
+      "actual": 68,
+      "predicted": 67.754,
+      "residual": 0.246
+    },
+    {
+      "actual": 66,
+      "predicted": 63.621,
+      "residual": 2.379
+    },
+    {
+      "actual": 63,
+      "predicted": 63.637,
+      "residual": -0.637
+    },
+    {
+      "actual": 62,
+      "predicted": 64.027,
+      "residual": -2.027
+    },
+    {
+      "actual": 64,
+      "predicted": 63.811,
+      "residual": 0.189
+    },
+    {
+      "actual": 66,
+      "predicted": 63.713,
+      "residual": 2.287
+    },
+    {
+      "actual": 66,
+      "predicted": 67.752,
+      "residual": -1.752
+    },
+    {
+      "actual": 70,
+      "predicted": 71.313,
+      "residual": -1.313
+    },
+    {
+      "actual": 66,
+      "predicted": 68.206,
+      "residual": -2.206
+    },
+    {
+      "actual": 63,
+      "predicted": 64.105,
+      "residual": -1.105
+    },
+    {
+      "actual": 63,
+      "predicted": 65.034,
+      "residual": -2.034
+    },
+    {
+      "actual": 69,
+      "predicted": 68.474,
+      "residual": 0.526
+    },
+    {
+      "actual": 70,
+      "predicted": 67.659,
+      "residual": 2.341
+    },
+    {
+      "actual": 67,
+      "predicted": 64.867,
+      "residual": 2.133
+    },
+    {
+      "actual": 69,
+      "predicted": 68.334,
+      "residual": 0.666
+    },
+    {
+      "actual": 67,
+      "predicted": 69.553,
+      "residual": -2.553
+    },
+    {
+      "actual": 68,
+      "predicted": 69.477,
+      "residual": -1.477
+    },
+    {
+      "actual": 69,
+      "predicted": 70.052,
+      "residual": -1.052
+    },
+    {
+      "actual": 69,
+      "predicted": 66.251,
+      "residual": 2.749
+    },
+    {
+      "actual": 61,
+      "predicted": 63.265,
+      "residual": -2.265
+    },
+    {
+      "actual": 70,
+      "predicted": 70.777,
+      "residual": -0.777
+    },
+    {
+      "actual": 67,
+      "predicted": 66.314,
+      "residual": 0.686
+    },
+    {
+      "actual": 67,
+      "predicted": 67.849,
+      "residual": -0.849
+    },
+    {
+      "actual": 61,
+      "predicted": 61.752,
+      "residual": -0.752
+    },
+    {
+      "actual": 63,
+      "predicted": 61.439,
+      "residual": 1.561
+    },
+    {
+      "actual": 62,
+      "predicted": 62.891,
+      "residual": -0.891
+    },
+    {
+      "actual": 70,
+      "predicted": 68.768,
+      "residual": 1.232
+    },
+    {
+      "actual": 68,
+      "predicted": 67.839,
+      "residual": 0.161
+    },
+    {
+      "actual": 63,
+      "predicted": 63.585,
+      "residual": -0.585
+    },
+    {
+      "actual": 64,
+      "predicted": 64.987,
+      "residual": -0.987
+    },
+    {
+      "actual": 66,
+      "predicted": 64.03,
+      "residual": 1.97
+    },
+    {
+      "actual": 64,
+      "predicted": 66.095,
+      "residual": -2.095
+    },
+    {
+      "actual": 64,
+      "predicted": 64.801,
+      "residual": -0.801
+    },
+    {
+      "actual": 62,
+      "predicted": 62.291,
+      "residual": -0.291
+    },
+    {
+      "actual": 64,
+      "predicted": 65.034,
+      "residual": -1.034
+    },
+    {
+      "actual": 65,
+      "predicted": 66.145,
+      "residual": -1.145
+    },
+    {
+      "actual": 63,
+      "predicted": 64.99,
+      "residual": -1.99
+    },
+    {
+      "actual": 75,
+      "predicted": 72.835,
+      "residual": 2.165
+    },
+    {
+      "actual": 62,
+      "predicted": 63.644,
+      "residual": -1.644
+    },
+    {
+      "actual": 70,
+      "predicted": 70.187,
+      "residual": -0.187
+    },
+    {
+      "actual": 63,
+      "predicted": 65.387,
+      "residual": -2.387
+    },
+    {
+      "actual": 74,
+      "predicted": 73.127,
+      "residual": 0.873
+    },
+    {
+      "actual": 66,
+      "predicted": 66.923,
+      "residual": -0.923
+    },
+    {
+      "actual": 66,
+      "predicted": 66.853,
+      "residual": -0.853
+    },
+    {
+      "actual": 70,
+      "predicted": 71.915,
+      "residual": -1.915
+    },
+    {
+      "actual": 63,
+      "predicted": 61.613,
+      "residual": 1.387
+    },
+    {
+      "actual": 72,
+      "predicted": 71.899,
+      "residual": 0.101
+    },
+    {
+      "actual": 66,
+      "predicted": 65.355,
+      "residual": 0.645
+    },
+    {
+      "actual": 66,
+      "predicted": 65.945,
+      "residual": 0.055
+    },
+    {
+      "actual": 69,
+      "predicted": 67.721,
+      "residual": 1.279
+    },
+    {
+      "actual": 63,
+      "predicted": 64.143,
+      "residual": -1.143
+    },
+    {
+      "actual": 70,
+      "predicted": 69.786,
+      "residual": 0.214
+    },
+    {
+      "actual": 67,
+      "predicted": 69.133,
+      "residual": -2.133
+    },
+    {
+      "actual": 67,
+      "predicted": 65.229,
+      "residual": 1.771
+    },
+    {
+      "actual": 75,
+      "predicted": 73.157,
+      "residual": 1.843
+    },
+    {
+      "actual": 70,
+      "predicted": 70.458,
+      "residual": -0.458
+    },
+    {
+      "actual": 67,
+      "predicted": 65.837,
+      "residual": 1.163
+    },
+    {
+      "actual": 66,
+      "predicted": 66.402,
+      "residual": -0.402
+    },
+    {
+      "actual": 67,
+      "predicted": 66.204,
+      "residual": 0.796
+    },
+    {
+      "actual": 70,
+      "predicted": 68.151,
+      "residual": 1.849
+    },
+    {
+      "actual": 63,
+      "predicted": 61.959,
+      "residual": 1.041
+    },
+    {
+      "actual": 64,
+      "predicted": 66.276,
+      "residual": -2.276
+    },
+    {
+      "actual": 64,
+      "predicted": 62.864,
+      "residual": 1.136
+    },
+    {
+      "actual": 65,
+      "predicted": 62.912,
+      "residual": 2.088
+    },
+    {
+      "actual": 70,
+      "predicted": 71.266,
+      "residual": -1.266
+    },
+    {
+      "actual": 65,
+      "predicted": 64.16,
+      "residual": 0.84
+    },
+    {
+      "actual": 71,
+      "predicted": 69.714,
+      "residual": 1.286
+    },
+    {
+      "actual": 72,
+      "predicted": 70.064,
+      "residual": 1.936
+    },
+    {
+      "actual": 66,
+      "predicted": 63.981,
+      "residual": 2.019
+    },
+    {
+      "actual": 71,
+      "predicted": 71.65,
+      "residual": -0.65
+    },
+    {
+      "actual": 72,
+      "predicted": 71.445,
+      "residual": 0.555
+    },
+    {
+      "actual": 63,
+      "predicted": 64.365,
+      "residual": -1.365
+    },
+    {
+      "actual": 71,
+      "predicted": 68.908,
+      "residual": 2.092
+    },
+    {
+      "actual": 66,
+      "predicted": 63.805,
+      "residual": 2.195
+    },
+    {
+      "actual": 63,
+      "predicted": 63.825,
+      "residual": -0.825
+    },
+    {
+      "actual": 70,
+      "predicted": 69.941,
+      "residual": 0.059
+    },
+    {
+      "actual": 67,
+      "predicted": 66.458,
+      "residual": 0.542
+    },
+    {
+      "actual": 73,
+      "predicted": 71.599,
+      "residual": 1.401
+    },
+    {
+      "actual": 67,
+      "predicted": 65.479,
+      "residual": 1.521
+    },
+    {
+      "actual": 69,
+      "predicted": 71.405,
+      "residual": -2.405
+    },
+    {
+      "actual": 67,
+      "predicted": 65.575,
+      "residual": 1.425
+    },
+    {
+      "actual": 73,
+      "predicted": 73.747,
+      "residual": -0.747
+    },
+    {
+      "actual": 67,
+      "predicted": 67.424,
+      "residual": -0.424
+    },
+    {
+      "actual": 71,
+      "predicted": 72.155,
+      "residual": -1.155
+    },
+    {
+      "actual": 59,
+      "predicted": 62.401,
+      "residual": -3.401
+    },
+    {
+      "actual": 70,
+      "predicted": 68.604,
+      "residual": 1.396
+    },
+    {
+      "actual": 70,
+      "predicted": 69.889,
+      "residual": 0.111
+    },
+    {
+      "actual": 67,
+      "predicted": 67.067,
+      "residual": -0.067
+    },
+    {
+      "actual": 68,
+      "predicted": 67.364,
+      "residual": 0.636
+    },
+    {
+      "actual": 60,
+      "predicted": 61.352,
+      "residual": -1.352
+    },
+    {
+      "actual": 64,
+      "predicted": 66.233,
+      "residual": -2.233
+    },
+    {
+      "actual": 70,
+      "predicted": 68.507,
+      "residual": 1.493
+    },
+    {
+      "actual": 72,
+      "predicted": 72.948,
+      "residual": -0.948
+    },
+    {
+      "actual": 73,
+      "predicted": 70.968,
+      "residual": 2.032
+    },
+    {
+      "actual": 74,
+      "predicted": 72.637,
+      "residual": 1.363
+    },
+    {
+      "actual": 66,
+      "predicted": 65.462,
+      "residual": 0.538
+    },
+    {
+      "actual": 65,
+      "predicted": 67.233,
+      "residual": -2.233
+    },
+    {
+      "actual": 63,
+      "predicted": 63.38,
+      "residual": -0.38
+    },
+    {
+      "actual": 63,
+      "predicted": 62.065,
+      "residual": 0.935
+    },
+    {
+      "actual": 69,
+      "predicted": 68.851,
+      "residual": 0.149
+    },
+    {
+      "actual": 62,
+      "predicted": 65.037,
+      "residual": -3.037
+    },
+    {
+      "actual": 65,
+      "predicted": 63.806,
+      "residual": 1.194
+    },
+    {
+      "actual": 70,
+      "predicted": 69.097,
+      "residual": 0.903
+    },
+    {
+      "actual": 67,
+      "predicted": 66.88,
+      "residual": 0.12
+    },
+    {
+      "actual": 63,
+      "predicted": 65.916,
+      "residual": -2.916
+    },
+    {
+      "actual": 67,
+      "predicted": 66.273,
+      "residual": 0.727
+    },
+    {
+      "actual": 68,
+      "predicted": 69.126,
+      "residual": -1.126
+    },
+    {
+      "actual": 68,
+      "predicted": 67.937,
+      "residual": 0.063
+    },
+    {
+      "actual": 67,
+      "predicted": 64.899,
+      "residual": 2.101
+    },
+    {
+      "actual": 67,
+      "predicted": 67.218,
+      "residual": -0.218
+    },
+    {
+      "actual": 73,
+      "predicted": 74.842,
+      "residual": -1.842
+    },
+    {
+      "actual": 70,
+      "predicted": 71.142,
+      "residual": -1.142
+    },
+    {
+      "actual": 67,
+      "predicted": 68.819,
+      "residual": -1.819
+    },
+    {
+      "actual": 70,
+      "predicted": 69.967,
+      "residual": 0.033
+    },
+    {
+      "actual": 73,
+      "predicted": 72.057,
+      "residual": 0.943
+    },
+    {
+      "actual": 64,
+      "predicted": 66.604,
+      "residual": -2.604
+    },
+    {
+      "actual": 72,
+      "predicted": 71.898,
+      "residual": 0.102
+    },
+    {
+      "actual": 68,
+      "predicted": 67.301,
+      "residual": 0.699
+    },
+    {
+      "actual": 72,
+      "predicted": 70.475,
+      "residual": 1.525
+    },
+    {
+      "actual": 63,
+      "predicted": 62.828,
+      "residual": 0.172
+    },
+    {
+      "actual": 66,
+      "predicted": 66.458,
+      "residual": -0.458
+    },
+    {
+      "actual": 63,
+      "predicted": 63.302,
+      "residual": -0.302
+    },
+    {
+      "actual": 72,
+      "predicted": 72.02,
+      "residual": -0.02
+    },
+    {
+      "actual": 64,
+      "predicted": 63.548,
+      "residual": 0.452
+    },
+    {
+      "actual": 70,
+      "predicted": 69.277,
+      "residual": 0.723
+    },
+    {
+      "actual": 65,
+      "predicted": 65.803,
+      "residual": -0.803
+    },
+    {
+      "actual": 65,
+      "predicted": 68.539,
+      "residual": -3.539
+    },
+    {
+      "actual": 73,
+      "predicted": 74.67,
+      "residual": -1.67
+    },
+    {
+      "actual": 65,
+      "predicted": 64.138,
+      "residual": 0.862
+    },
+    {
+      "actual": 63,
+      "predicted": 65.002,
+      "residual": -2.002
+    },
+    {
+      "actual": 69,
+      "predicted": 68.877,
+      "residual": 0.123
+    },
+    {
+      "actual": 68,
+      "predicted": 68.24,
+      "residual": -0.24
+    },
+    {
+      "actual": 71,
+      "predicted": 70.085,
+      "residual": 0.915
+    },
+    {
+      "actual": 62,
+      "predicted": 64.622,
+      "residual": -2.622
+    },
+    {
+      "actual": 67,
+      "predicted": 66.358,
+      "residual": 0.642
+    },
+    {
+      "actual": 64,
+      "predicted": 64.879,
+      "residual": -0.879
+    },
+    {
+      "actual": 69,
+      "predicted": 68.58,
+      "residual": 0.42
+    },
+    {
+      "actual": 66,
+      "predicted": 66.613,
+      "residual": -0.613
+    },
+    {
+      "actual": 68,
+      "predicted": 68.191,
+      "residual": -0.191
+    },
+    {
+      "actual": 66,
+      "predicted": 65.804,
+      "residual": 0.196
+    },
+    {
+      "actual": 72,
+      "predicted": 70.738,
+      "residual": 1.262
+    },
+    {
+      "actual": 65,
+      "predicted": 65.519,
+      "residual": -0.519
+    },
+    {
+      "actual": 68,
+      "predicted": 66.068,
+      "residual": 1.932
+    },
+    {
+      "actual": 67,
+      "predicted": 68.506,
+      "residual": -1.506
+    },
+    {
+      "actual": 70,
+      "predicted": 68.499,
+      "residual": 1.501
+    },
+    {
+      "actual": 69,
+      "predicted": 69.373,
+      "residual": -0.373
+    },
+    {
+      "actual": 62,
+      "predicted": 61.852,
+      "residual": 0.148
+    },
+    {
+      "actual": 70,
+      "predicted": 70.85,
+      "residual": -0.85
+    },
+    {
+      "actual": 67,
+      "predicted": 70.111,
+      "residual": -3.111
+    },
+    {
+      "actual": 65,
+      "predicted": 63.369,
+      "residual": 1.631
+    },
+    {
+      "actual": 77,
+      "predicted": 73.585,
+      "residual": 3.415
+    },
+    {
+      "actual": 67,
+      "predicted": 68.828,
+      "residual": -1.828
+    },
+    {
+      "actual": 69,
+      "predicted": 67.785,
+      "residual": 1.215
+    },
+    {
+      "actual": 70,
+      "predicted": 69.094,
+      "residual": 0.906
+    },
+    {
+      "actual": 65,
+      "predicted": 65.975,
+      "residual": -0.975
+    },
+    {
+      "actual": 68,
+      "predicted": 67.476,
+      "residual": 0.524
+    },
+    {
+      "actual": 65,
+      "predicted": 65.768,
+      "residual": -0.768
+    },
+    {
+      "actual": 65,
+      "predicted": 63.928,
+      "residual": 1.072
+    },
+    {
+      "actual": 62,
+      "predicted": 62.282,
+      "residual": -0.282
+    },
+    {
+      "actual": 64,
+      "predicted": 64.767,
+      "residual": -0.767
+    },
+    {
+      "actual": 71,
+      "predicted": 71.12,
+      "residual": -0.12
+    },
+    {
+      "actual": 71,
+      "predicted": 70.183,
+      "residual": 0.817
+    },
+    {
+      "actual": 69,
+      "predicted": 69.436,
+      "residual": -0.436
+    },
+    {
+      "actual": 64,
+      "predicted": 62.767,
+      "residual": 1.233
+    },
+    {
+      "actual": 67,
+      "predicted": 67.134,
+      "residual": -0.134
+    },
+    {
+      "actual": 72,
+      "predicted": 70.391,
+      "residual": 1.609
+    },
+    {
+      "actual": 68,
+      "predicted": 69.783,
+      "residual": -1.783
+    },
+    {
+      "actual": 64,
+      "predicted": 65.062,
+      "residual": -1.062
+    },
+    {
+      "actual": 66,
+      "predicted": 66.428,
+      "residual": -0.428
+    },
+    {
+      "actual": 70,
+      "predicted": 69.912,
+      "residual": 0.088
+    },
+    {
+      "actual": 67,
+      "predicted": 66.636,
+      "residual": 0.364
+    },
+    {
+      "actual": 65,
+      "predicted": 67.683,
+      "residual": -2.683
+    },
+    {
+      "actual": 62,
+      "predicted": 62.487,
+      "residual": -0.487
+    },
+    {
+      "actual": 71,
+      "predicted": 68.679,
+      "residual": 2.321
+    },
+    {
+      "actual": 69,
+      "predicted": 68.391,
+      "residual": 0.609
+    },
+    {
+      "actual": 68,
+      "predicted": 67.756,
+      "residual": 0.244
+    },
+    {
+      "actual": 67,
+      "predicted": 67.32,
+      "residual": -0.32
+    },
+    {
+      "actual": 66,
+      "predicted": 67.116,
+      "residual": -1.116
+    },
+    {
+      "actual": 65,
+      "predicted": 63.851,
+      "residual": 1.149
+    },
+    {
+      "actual": 69,
+      "predicted": 68.622,
+      "residual": 0.378
+    },
+    {
+      "actual": 61,
+      "predicted": 61.568,
+      "residual": -0.568
+    },
+    {
+      "actual": 68,
+      "predicted": 66.362,
+      "residual": 1.638
+    },
+    {
+      "actual": 66,
+      "predicted": 66.232,
+      "residual": -0.232
+    },
+    {
+      "actual": 68,
+      "predicted": 67.932,
+      "residual": 0.068
+    },
+    {
+      "actual": 73,
+      "predicted": 73.655,
+      "residual": -0.655
+    },
+    {
+      "actual": 62,
+      "predicted": 62.454,
+      "residual": -0.454
+    },
+    {
+      "actual": 70,
+      "predicted": 69.219,
+      "residual": 0.781
+    },
+    {
+      "actual": 68,
+      "predicted": 65.326,
+      "residual": 2.674
+    },
+    {
+      "actual": 61,
+      "predicted": 62.582,
+      "residual": -1.582
+    },
+    {
+      "actual": 64,
+      "predicted": 65.848,
+      "residual": -1.848
+    },
+    {
+      "actual": 69,
+      "predicted": 68.472,
+      "residual": 0.528
+    },
+    {
+      "actual": 63,
+      "predicted": 65.936,
+      "residual": -2.936
+    },
+    {
+      "actual": 65,
+      "predicted": 64.704,
+      "residual": 0.296
+    },
+    {
+      "actual": 65,
+      "predicted": 65.551,
+      "residual": -0.551
+    },
+    {
+      "actual": 64,
+      "predicted": 65.3,
+      "residual": -1.3
+    },
+    {
+      "actual": 69,
+      "predicted": 67.323,
+      "residual": 1.677
+    },
+    {
+      "actual": 70,
+      "predicted": 67.807,
+      "residual": 2.193
+    },
+    {
+      "actual": 63,
+      "predicted": 62.97,
+      "residual": 0.03
+    },
+    {
+      "actual": 65,
+      "predicted": 63.077,
+      "residual": 1.923
+    },
+    {
+      "actual": 71,
+      "predicted": 69.175,
+      "residual": 1.825
+    },
+    {
+      "actual": 63,
+      "predicted": 62.138,
+      "residual": 0.862
+    },
+    {
+      "actual": 62,
+      "predicted": 64.36,
+      "residual": -2.36
+    },
+    {
+      "actual": 72,
+      "predicted": 69.17,
+      "residual": 2.83
+    },
+    {
+      "actual": 65,
+      "predicted": 65.942,
+      "residual": -0.942
+    },
+    {
+      "actual": 68,
+      "predicted": 67.169,
+      "residual": 0.831
+    },
+    {
+      "actual": 64,
+      "predicted": 66.087,
+      "residual": -2.087
+    },
+    {
+      "actual": 70,
+      "predicted": 68.185,
+      "residual": 1.815
+    },
+    {
+      "actual": 67,
+      "predicted": 67.87,
+      "residual": -0.87
+    },
+    {
+      "actual": 64,
+      "predicted": 66.234,
+      "residual": -2.234
+    },
+    {
+      "actual": 71,
+      "predicted": 68.947,
+      "residual": 2.053
+    },
+    {
+      "actual": 68,
+      "predicted": 69.2,
+      "residual": -1.2
+    }
+  ],
+  "importance": [
+    {
+      "feature": "Previous_Scores",
+      "value": 0.20418135661112485
+    },
+    {
+      "feature": "Attendance",
+      "value": 1.7069553848318864
+    },
+    {
+      "feature": "Hours_Studied",
+      "value": 1.1461322070966815
+    },
+    {
+      "feature": "Sleep_Hours",
+      "value": -0.0002852440333384332
+    },
+    {
+      "feature": "Tutoring_Sessions",
+      "value": 0.1701586168943784
+    },
+    {
+      "feature": "Extracurricular_Activities",
+      "value": 0.027445436083186253
+    }
+  ],
+  "attendance_error": [
+    {
+      "band": "(-0.001, 70.0]",
+      "count": 272,
+      "mae": 1.2959077946525717
+    },
+    {
+      "band": "(70.0, 85.0]",
+      "count": 382,
+      "mae": 1.2235460999709882
+    },
+    {
+      "band": "(85.0, 100.0]",
+      "count": 337,
+      "mae": 1.18184661200384
+    }
+  ]
+}
