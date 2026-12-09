@@ -11,7 +11,8 @@ test('hosted deep links, seeded dashboard and real score prediction', async ({pa
   for(const path of paths) {
     const response=await page.goto(path)
     expect(response.status(), path).toBe(200)
-    await expect(page.getByText('API connected')).toBeVisible()
+    await expect(page.getByText('API connected',{exact:true})).toHaveCount(0)
+    await expect(page.getByText('Portfolio project',{exact:true})).toHaveCount(0)
     await expect(page.getByRole('heading',{level:1})).toBeVisible()
   }
   const health=await request.get('/api/health')
@@ -38,5 +39,3 @@ test('hosted deep links, seeded dashboard and real score prediction', async ({pa
   expect(Number(await page.getByRole('meter').getAttribute('aria-valuenow'))).toBeGreaterThan(0)
   expect(errors).toEqual([])
 })
-
-

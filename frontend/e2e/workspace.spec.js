@@ -13,7 +13,8 @@ test('all nine pages render on desktop without console errors',async ({page})=>{
   for(const [path,title] of pages){
     await page.goto(path)
     await expect(page.getByRole('heading',{level:1,name:title})).toBeVisible()
-    await expect(page.getByText('API connected')).toBeVisible()
+    await expect(page.getByText('API connected',{exact:true})).toHaveCount(0)
+    await expect(page.getByText('Portfolio project',{exact:true})).toHaveCount(0)
     await expect(page.getByRole('alert')).toHaveCount(0)
   }
   expect(errors).toEqual([])
@@ -68,4 +69,3 @@ test('batch, what-if sliders, recommendations, mobile navigation and theme',asyn
   expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390)
   await page.screenshot({path:resolve(shots,'mobile-dark.png'),fullPage:true,animations:'disabled'})
 })
-

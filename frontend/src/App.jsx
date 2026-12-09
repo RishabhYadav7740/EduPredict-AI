@@ -34,13 +34,10 @@ export default function App(){
       <nav aria-label="Main navigation">{links.map(([name,path,Icon],index)=><div key={path}>
       {[0,2,5].includes(index)&&<p className="nav-group">{index===0?'Workspace':index===2?'Predictions':'Intelligence'}</p>}
       <NavLink to={path} end={path==='/'} onClick={()=>setOpen(false)}><Icon size={18}/>{name}</NavLink></div>)}</nav>
-      <div className="sidebar-footer"><div className="avatar">RY</div><div><strong>Rishabh Yadav</strong><small>Portfolio project</small></div></div>
     </aside>
     <div className="workspace"><header className="topbar"><div><button className="menu outline" aria-label={open?'Close navigation':'Open navigation'} onClick={()=>setOpen(!open)}>{open?<X size={18}/>:<Menu size={18}/>}</button><span>{current}</span></div>
-      <div className="top-actions"><span className={'connection '+(health.data?'online':'')}><i/>{health.data?'API connected':health.loading?'Connecting':'API unavailable'}</span>
-      <button className="outline theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} onClick={()=>setDark(!dark)}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button></div></header>
+      <button className="outline theme" aria-label={dark?'Switch to light mode':'Switch to dark mode'} onClick={()=>setDark(!dark)}>{dark?<Sun size={18}/>:<Moon size={18}/>}</button></header>
     <main><Routes>{links.map(([,path,,Page])=><Route key={path} path={path} element={<Page publicDemo={health.data?.public_demo}/>}/>)}
       <Route path="*" element={<div className="card"><h1>Page unavailable</h1><Link to="/">Go to overview <ArrowUpRight size={15}/></Link></div>}/></Routes></main>
     </div></div>
 }
-
