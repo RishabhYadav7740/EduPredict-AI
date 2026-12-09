@@ -2,9 +2,11 @@ from pathlib import Path
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
+from sklearn.model_selection import train_test_split
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
+SEED = 42
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data/raw/student_performance.csv"
 TARGET = "Exam_Score"
@@ -24,6 +26,12 @@ def load_data():
     for key in [*NUMERIC, TARGET]:
         frame[key] = pd.to_numeric(frame[key], errors="coerce")
     return frame.loc[frame[TARGET].between(0, 100)].reset_index(drop=True)
+
+def split_data(data):
+    X, y = data[list(FIELDS)], data[TARGET]
+    X_train, X_hold, y_train, y_hold = train_test_split(X, y, test_size=.30, random_state=SEED)
+    X_cal, X_test, y_cal, y_test = train_test_split(X_hold, y_hold, test_size=.5, random_state=SEED)
+    return X_train, X_cal, X_test, y_train, y_cal, y_test
 
 def transformer(numeric):
     return ColumnTransformer([

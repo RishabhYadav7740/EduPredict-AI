@@ -24,7 +24,7 @@ export function Result({result,compact=false}){
     <div><span className="pill">{result.category}</span>{result.demo&&<span className="demo-tag">Sample</span>}
       <h3>Predicted exam score</h3><p>{change>=0?'+':''}{format(change)} points versus previous score</p>
       <p className="muted">90% interval · {format(result.interval[0])} to {format(result.interval[1])}</p>
-      {!compact&&<small className="muted">{new Date(result.timestamp).toLocaleString()}</small>}</div>
+      </div>
   </section>
   {result.warnings.map(warning=><p className="feedback error" key={warning}>{warning}</p>)}
   {!compact&&<><Bars title="Feature contributions" caption={'Shapley point changes from a background prediction of '+format(result.baseline)+' points.'}

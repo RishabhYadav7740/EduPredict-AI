@@ -21,7 +21,7 @@ export function download(blob,name) {
   setTimeout(()=>URL.revokeObjectURL(url),1000)
 }
 export function exportRows(items) {
-  const columns=['id','student_id','score','category','timestamp','demo',...Object.keys(items[0]?.profile || {})]
+  const columns=['id','student_id','score','category','demo',...Object.keys(items[0]?.profile || {})]
   const quote=value=>'"'+String(value??'').replaceAll('"','""')+'"'
   const csv=[columns.join(','),...items.map(row=>columns.map(key=>quote(row[key] ?? row.profile[key])).join(','))]
   download(new Blob([csv.join('\n')],{type:'text/csv'}),'edupredict_results.csv')

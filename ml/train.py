@@ -20,11 +20,10 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import FunctionTransformer
 from sklearn.tree import DecisionTreeRegressor
 from xgboost import XGBRegressor
-from .evaluate import evaluate, predict_scores
+from .evaluate import evaluate, predict_scores, score_points
 from .feature_engineering import engagement
-from .preprocessing import CATEGORY, FIELDS, NUMERIC, RAW, ROOT, TARGET, load_data, transformer
+from .preprocessing import CATEGORY, FIELDS, NUMERIC, RAW, ROOT, SEED, TARGET, load_data, split_data, transformer
 
-SEED = 42
 MODELS = ROOT / "models"
 FIGURES = ROOT / "reports/figures"
 
@@ -42,9 +41,7 @@ def main():
         directory.mkdir(parents=True, exist_ok=True)
     data.to_csv(ROOT/"data/processed/cleaned_data.csv", index=False)
     data[list(FIELDS)].head(15).to_csv(ROOT/"data/samples/sample_students.csv", index=False)
-    X, y = data[list(FIELDS)], data[TARGET]
-    X_train, X_hold, y_train, y_hold = train_test_split(X, y, test_size=.30, random_state=SEED)
-    X_cal, X_test, y_cal, y_test = train_test_split(X_hold, y_hold, test_size=.5, random_state=SEED)
+    X_train, X_cal, X_test, y_train, y_cal, y_test = split_data(data)
     cv = KFold(5, shuffle=True, random_state=SEED)
     regressors = {
         "Dummy": DummyRegressor(strategy="median"), "Linear Regression": LinearRegression(),
@@ -99,8 +96,8 @@ def main():
     metrics = dict(**next(row for row in rows if row["model"] == selected), comparison=rows,
                    interval=dict(nominal=.9, radius=q, coverage=float(np.mean(np.abs(held-predicted)<=q)),
                                  calibration_rows=len(residuals), test_rows=len(held)),
-                   points=[dict(actual=int(a), predicted=round(float(p),3), residual=round(float(a-p),3))
-                           for a,p in zip(held,predicted)],
+                   points=score_points(held, predicted),
+                   training_points=score_points(y_train, predict_scores(pipeline, X_train)),
                    importance=[dict(feature=k,value=float(v)) for k,v in zip(FIELDS,importance.importances_mean)],
                    attendance_error=[dict(band=str(r.attendance),count=int(r["size"]),mae=float(r["mean"]))
                                      for _,r in group_errors.iterrows()])

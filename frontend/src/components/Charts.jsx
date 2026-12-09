@@ -1,4 +1,4 @@
-import {Bar,BarChart,CartesianGrid,Cell,Line,LineChart,ReferenceLine,ResponsiveContainer,Scatter,ScatterChart,Tooltip,XAxis,YAxis} from 'recharts'
+import {Bar,BarChart,CartesianGrid,Cell,ReferenceLine,ResponsiveContainer,Scatter,ScatterChart,Tooltip,XAxis,YAxis} from 'recharts'
 const colors=['#6366f1','#2c9bd7','#9b65df','#19a895','#ef9c52']
 const grid=<CartesianGrid strokeDasharray="3 5" stroke="var(--line)"/>
 export function Graph({title,caption,children}){
@@ -12,17 +12,14 @@ export function Bars({title,caption,data,x='label',y='value',horizontal=false}){
     <Bar dataKey={y} radius={[4,4,2,2]}>{data.map((item,i)=><Cell key={i} fill={item[y]<0?'#e28b73':horizontal?'#6366f1':colors[i%colors.length]}/>)}</Bar>
   </BarChart></Graph>
 }
-export function Points({title,caption,data,x,y,xLabel,yLabel}){
+export function Points({title,caption,data,x,y,xLabel,yLabel,agreement=false}){
+  const domain=agreement?[0,100]:undefined
   return <Graph title={title} caption={caption}><ScatterChart margin={{bottom:16,right:18}}>
-    {grid}<XAxis dataKey={x} type="number" name={xLabel} label={{value:xLabel,position:'insideBottom',offset:-12}}/>
-    <YAxis width={55} dataKey={y} type="number" name={yLabel}/><Tooltip cursor={{strokeDasharray:'3 3'}}/>
-    <Scatter data={data} fill="#6366f1" fillOpacity={.52}/>
+    {grid}<XAxis dataKey={x} type="number" domain={domain} name={xLabel} label={{value:xLabel,position:'insideBottom',offset:-12}}/>
+    <YAxis width={55} dataKey={y} type="number" domain={domain} name={yLabel}/><Tooltip cursor={{strokeDasharray:'3 3'}}/>
+    {agreement&&<ReferenceLine segment={[{x:0,y:0},{x:100,y:100}]} stroke="var(--muted)" strokeDasharray="4 4"/>}
+    <Scatter data={data} fill="#6366f1" fillOpacity={.52} isAnimationActive={!agreement}/>
   </ScatterChart></Graph>
-}
-export function Trend({data}){
-  return <Graph title="Average prediction over time"><LineChart data={data} margin={{right:15}}>
-    {grid}<XAxis dataKey="label"/><YAxis width={42} domain={[0,100]}/><Tooltip/><Line type="monotone" dataKey="value" stroke="#6366f1" strokeWidth={3}/>
-  </LineChart></Graph>
 }
 export function distribution(values,bounds=[0,50,60,70,80,90,100]){
   return bounds.slice(0,-1).map((low,index)=>{
