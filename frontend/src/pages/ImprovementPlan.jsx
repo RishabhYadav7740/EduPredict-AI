@@ -1,5 +1,6 @@
 import {useState} from 'react'
 import {Advice,Fields,Result,samples} from '../components/Profile'
+import SavedPredictionPicker from '../components/SavedPredictionPicker'
 import {Feedback,useQuery,useRequest} from '../components/Async'
 import {format,get,post} from '../services/api'
 
@@ -16,12 +17,9 @@ export default function ImprovementPlan(){
   return <><div className="heading"><h1>Personalized improvement plan</h1><p>Build a weekly routine around your academic profile and explore a modeled target score.</p></div>
     <Feedback {...fields}/><Feedback {...history}/>
     <div className="split"><form className="card" onSubmit={e=>{e.preventDefault();request.run(()=>post('/recommendations',prediction?{prediction_id:prediction,target}:{profile,target}))}}>
-      <h2>Plan inputs</h2><label>Saved prediction<select value={prediction} onChange={e=>{setPrediction(e.target.value);request.clear()}}>
-        <option value="">Enter a profile</option>
-        {savedPredictions.length>0&&<optgroup label="Student ID · Predicted marks">
-          {savedPredictions.map(row=><option value={row.id} key={row.id}>{row.student_number} · {format(row.score)}</option>)}
-        </optgroup>}
-      </select></label>
+      <h2>Plan inputs</h2>
+      <SavedPredictionPicker predictions={savedPredictions} value={prediction}
+        onChange={id=>{setPrediction(id);request.clear()}}/>
       {!prediction&&<><button className="outline inline-space" type="button" onClick={()=>setProfile(samples(features))}>Use sample profile</button>
       <Fields features={features} profile={profile} setProfile={setProfile} prefix="plan"/></>}
       <label className="target">Target score<input type="number" required min="0" max="100" step="any" value={target} onChange={e=>setTarget(e.target.value)}/></label>
